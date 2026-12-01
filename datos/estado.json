@@ -467,6 +467,24 @@
    "tipo": "5",
    "marcas": 342,
    "coincidencias": 0
+  },
+  "e01711f8-dcec-f111-895d-040973dcfef1": {
+   "fecha": "2026-11-30",
+   "tipo": "2",
+   "marcas": 1255,
+   "coincidencias": 1
+  },
+  "fc8809d4-88ed-f111-895d-040973dcfef1": {
+   "fecha": "2026-11-30",
+   "tipo": "5",
+   "marcas": 224,
+   "coincidencias": 0
+  },
+  "add26b97-8fed-f111-895d-040973dcfef1": {
+   "fecha": "2026-12-01",
+   "tipo": "2",
+   "marcas": 738,
+   "coincidencias": 1
   }
  },
  "vistos": [
@@ -503,10 +521,12 @@
   "9fba8f51-0fdd-f111-895b-040973dcfef1|1698399|EOL Research",
   "a30041b6-8ecc-f111-8959-040973dcfef1|1671098|Amor por la Marca",
   "a30041b6-8ecc-f111-8959-040973dcfef1|1675616|Amor por la Marca",
+  "add26b97-8fed-f111-895d-040973dcfef1|1699349|Amor por la Marca",
   "c4e3ce96-0fe8-f111-895b-040973dcfef1|1663595|EOL Research",
   "c4e3ce96-0fe8-f111-895b-040973dcfef1|1698687|Amor por la Marca",
   "d3e0a459-46e7-f111-895b-040973dcfef1|1670948|Amor por la Marca",
   "d3e0a459-46e7-f111-895b-040973dcfef1|1680446|Amor por la Marca",
+  "e01711f8-dcec-f111-895d-040973dcfef1|1671123|Amor por la Marca",
   "ea0d0b38-21ce-f111-895b-040973dcfef1|1676279|Amor por la Marca",
   "eb887b8a-0ec7-f111-8959-040973dcfef1|1675331|Amor por la Marca",
   "f1ce18f5-e2d9-f111-895b-040973dcfef1|1698687|Amor por la Marca",
@@ -517,18 +537,18 @@
   "f83d9c62-6ad4-f111-895b-040973dcfef1|1661867|Amor por la Marca"
  ],
  "huella_claves": "44d0eaa1d15a6ea054a7ac8da9566c1e2fd8b642",
- "ultima_revision": "2026-11-30 10:39",
+ "ultima_revision": "2026-12-01 11:23",
  "fallos_seguidos": 0,
  "acumulado": {
-  "marcas": 52847,
-  "docs": 78,
-  "coincidencias": 42
+  "marcas": 55064,
+  "docs": 81,
+  "coincidencias": 44
  },
  "ultimo_resumen": {
-  "cuando": "2026-11-30 10:39",
-  "documentos": 1,
-  "marcas": 342,
-  "solicitudes": 342,
-  "nuevas": 0
+  "cuando": "2026-12-01 11:23",
+  "documentos": 3,
+  "marcas": 2217,
+  "solicitudes": 2097,
+  "nuevas": 2
  }
 }
