@@ -509,6 +509,12 @@
    "tipo": "2",
    "marcas": 1012,
    "coincidencias": 0
+  },
+  "740e7853-e4ef-f111-895d-040973dcfef1": {
+   "fecha": "2026-12-03",
+   "tipo": "5",
+   "marcas": 229,
+   "coincidencias": 1
   }
  },
  "vistos": [
@@ -539,6 +545,7 @@
   "5c526829-d8d2-f111-895b-040973dcfef1|1658444|Amor por la Marca",
   "5cb9090f-6ac9-f111-8959-040973dcfef1|1694530|Amor por la Marca",
   "7214effa-40d1-f111-895b-040973dcfef1|518055|Amor por la Marca",
+  "740e7853-e4ef-f111-895d-040973dcfef1|1702979|Amor por la Marca",
   "7934b376-d9dd-f111-895b-040973dcfef1|1699349|Amor por la Marca",
   "891481f6-4ddc-f111-895b-040973dcfef1|1678686|Amor por la Marca",
   "9ed10b6c-c3d6-f111-895b-040973dcfef1|1697760|Amor por la Marca",
@@ -563,18 +570,18 @@
   "f83d9c62-6ad4-f111-895b-040973dcfef1|1661867|Amor por la Marca"
  ],
  "huella_claves": "44d0eaa1d15a6ea054a7ac8da9566c1e2fd8b642",
- "ultima_revision": "2026-12-03 11:36",
+ "ultima_revision": "2026-12-04 10:37",
  "fallos_seguidos": 0,
  "acumulado": {
-  "marcas": 57727,
-  "docs": 85,
-  "coincidencias": 46
+  "marcas": 57956,
+  "docs": 86,
+  "coincidencias": 47
  },
  "ultimo_resumen": {
-  "cuando": "2026-12-03 11:36",
-  "documentos": 2,
-  "marcas": 1346,
-  "solicitudes": 1283,
-  "nuevas": 0
+  "cuando": "2026-12-04 10:37",
+  "documentos": 1,
+  "marcas": 229,
+  "solicitudes": 229,
+  "nuevas": 1
  }
 }
