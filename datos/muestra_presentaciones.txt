@@ -1,200 +1,200 @@
 1
-09 DE DICIEMBRE DE 2026
+10 DE DICIEMBRE DE 2026
 Nro 
 expedient
 e Subtipo solicitud Denominación Clases de Niza Tipo de Signo Regíon
-1 1703549 Marca de P&S MAGNOLIA TAROT 9 y 45 Denominativa
-2 1703550 Marca de P&S VIEDMA MEDICAL EDUCATION 9 Denominativa
-3 1703551 Marca de P&S ROSTER PAD 42 Denominativa
-4 1703552 Marca de P&S MayHexaNutri 29 Mixta
-5 1703553 Marca de P&S STALH 7 Mixta
-6 1703554 Marca de P&S Cepas Wine Bar 43 Mixta
-7 1703555 Marca de P&S DISTRITO CUMBRES
-1, 4, 6, 9, 14, 16, 25, 35, 
-36, 37, 38, 39, 40, 41, 42 y 
-44 Denominativa
-8 1703556 Marca de P&S PLAN MINERO CONJUNTO
-1, 4, 6, 9, 14, 16, 25, 35, 
-36, 37, 38, 39, 40, 41, 42 y 
-44 Denominativa
-9 1703557 Marca de P&S PMC
-1, 4, 6, 9, 14, 16, 25, 35, 
-36, 37, 38, 39, 40, 41, 42 y 
-44 Denominativa
-10 1703558 Marca de P&S BELÊ 25 y 35 Denominativa
-11 1703559 Marca de P&S DISTRITO ANDES
-1, 4, 6, 9, 14, 16, 25, 35, 
-36, 37, 38, 39, 40, 41, 42 y 
-44 Denominativa
-12 1703560 Marca de P&S Artbreakr 42 Denominativa
-13 1703561 Marca de P&S MAGNA HAIR & BEAUTY 44 Denominativa
-14 1703562 Marca de P&S LETOYO 28 Denominativa
-15 1703563 Marca de P&S ESCAPE CHILE 28 Denominativa
-16 1703564 Marca de P&S Koma 30 y 43 Denominativa
-17 1703565 Marca de P&S CALCÚLATE ESTA 42 Mixta
-18 1703566 Marca de P&S bioagentica 42 Denominativa
-19 1703567 Marca de P&S ByPascale 25 y 35 Denominativa
-20 1703568 Marca de P&S AFAQ AMBRON 3 Denominativa
-21 1703569 Marca de P&S Marke 9 Denominativa
-22 1703570 Marca de P&S AFAQ REESHA 3 Denominativa
-23 1703571 Marca de P&S Terral 9 y 25 Mixta
-24 1703572 Marca de P&S Papa Mía 35 y 43 Denominativa
-25 1703573 Marca de P&S ACGESA 44 Mixta
-26 1703574 Marca de P&S INDEXEALO 42 Denominativa
+1 0000266 Solicitud Internacional La Furia del Libro 35 y 41 Mixta
+2 1703772 Marca de P&S RI RENTINVERS INVERSIONES 36 Mixta
+3 1703773 Marca de P&S Un cuento para soñar. 41 Denominativa
+4 1703774 Marca de P&S MANTIVA 35 Denominativa
+5 1703775 Marca de P&S Planeta Acústico 9, 41 y 42 Denominativa
+6 1703776 Marca de P&S Un cuento, un abrazo. 41 Denominativa
+7 1703777 Marca de P&S UNOpedia 42 Denominativa
+8 1703778 Marca de P&S FELIPE RITMO & CUMBIA 41 Mixta
+9 1703779 Marca de P&S UNOpedia 41 Denominativa
+10 1703780 Marca de P&S UNOpedia 36 Denominativa
+11 1703781 Marca de P&S RADIO RECREO 38 Denominativa
+12 1703782 Marca de P&S DOMINAL 5 Denominativa
+13 1703783 Marca de P&S UNOpedia 35 Denominativa
+14 1703784 Marca de P&S D2V 35 Mixta
+15 1703785 Marca de P&S GestAI 35 y 42 Mixta
+16 1703786 Marca de P&S BÁRBARA WILDE. 16 y 24 Mixta
+17 1703787 Marca de P&S IMPULSA PAPELERÍA 16 Denominativa
+18 1703788 Marca de P&S Cafest 35 y 41 Mixta
+19 1703789 Marca de P&S Bioboden protect praderas 1 Denominativa
+20 1703790 Frase prop. de marca de P&S ESDERULOS, LIBERA TUS RULOS 3 Denominativa
+21 1703791 Marca de P&S ETEKA 35 y 42 Mixta
+22 1703792 Marca de P&S AGROBODEN 35 Denominativa
+23 1703793 Marca de P&S Proyecto Nails 41 y 44 Mixta
+24 1703794 Marca de P&S OUTNOVA 35 Denominativa
+25 1703795 Marca de P&S OUTNOVA 41 Denominativa
+26 1703796 Marca de P&S KEU-KEN 35 Mixta
+27 1703797 Marca de P&S OUTNOVA 42 Denominativa
+28 1703798 Marca de P&S
+BALANCE LABORAL CONSULTORES AUDITORÍA Y 
+GESTIÓN 35 Mixta
+29 1703799 Marca de P&S DORAL 28 Mixta
+30 1703800 Marca de P&S FITEST conCiencia al dolor 44 Mixta
+31 1703801 Marca de P&S ABEJA RUN RUN 35 Mixta
+32 1703802 Marca de P&S EBY0 32 Denominativa
+33 1703803 Marca de P&S DORAL 23 Mixta
 2
-27 1703575 Marca de P&S OTOLITIKA 9 Denominativa
-28 1703576 Marca de P&S SUMERITA 31 Denominativa
-29 1703577 Marca de P&S VALKA 5 Denominativa
-30 1703578 Marca de P&S Carbon White 3 Denominativa
-31 1703579 Marca de P&S SOKO.DEMO 43 Mixta
-32 1703580 Marca de P&S 29 Figurativa
-33 1703581 Marca de P&S demoxmagnolia 43 Mixta
-34 1703582 Marca de P&S PROFOR TRADING 31 Denominativa
-35 1703583 Marca de P&S LICAN 31 Denominativa
-36 1703584 Marca de P&S NEXMAQ 35 Denominativa
-37 1703585 Marca de P&S ALMA BAR COCKTAILS 33 Denominativa
-38 1703586 Marca de P&S HACIENDA GUAY GUAY 35 Mixta
-39 1703587 Marca de P&S Talabartería Jazmin 18 Mixta
-40 1703588 Marca de P&S Talabartería Jazmin 25 Mixta
-41 1703589 Marca de P&S Bruma Rosa 3 Mixta
-42 1703590 Marca de P&S CERODATOS 42 Denominativa
-43 1703591 Marca de P&S AI Ice Pro 9 y 11 Denominativa
-44 1703592 Marca de P&S AI Saving 7, 9 y 11 Denominativa
-45 1703593 Marca de P&S GALGO 16 Denominativa
-46 1703594 Marca de P&S COLORIUM 16 Denominativa
-47 1703595 Marca de P&S INTEGRASUITE 42 Denominativa
-48 1703596 Marca de P&S constructora alto sacramento 37 Denominativa
-49 1703597 Marca de P&S ROSTER 37, 40 y 42 Denominativa
-50 1703598 Marca de P&S Adjudica.Pro 9, 35, 36 y 42 Mixta
-51 1703599 Marca de P&S jurel tipo salmon 41 Denominativa
-52 1703600 Marca de P&S BIOINSTINTO 3 Mixta
-53 1703601 Marca de P&S isustentable.cl 42 Denominativa
-54 1703602 Marca de P&S SOLTEXMAQ 37 Mixta
-55 1703603 Marca de P&S WWW.SOLTE.CL 38 Denominativa
-56 1703604 Marca de P&S MKRPG 28 Denominativa
-57 1703605 Marca de P&S SOLTE 9 Denominativa
-58 1703606 Marca de P&S Trimurti 36 Denominativa
-59 1703607 Marca de P&S PUNTO DE INFLEXIÓN 41 Denominativa
-60 1703608 Marca de P&S AFY BS 36 Mixta
-61 1703609 Marca de P&S AFY BS 9 Mixta
-62 1703610 Marca de P&S Ortopedias Talquinas 35 Mixta
-63 1703611 Marca de P&S AFY BS 35 Mixta
-64 1703612 Marca de P&S AFY BS 42 Mixta
-65 1703613 Marca de P&S pelen 29 y 30 Denominativa
-66 1703614 Marca de P&S JOY & GROW 35 Mixta
+34 1703804 Marca de P&S GARDEN COFFEE 43 Mixta
+35 1703805 Marca de P&S TAMPAX SEGURA, SIN VERGÜENZA 5 Denominativa
+36 1703806 Marca de P&S MUIBON SUPERCHOC XL 30 Denominativa
+37 1703807 Marca de P&S Itálica Gelato 30 Denominativa
+38 1703808 Marca de P&S IS IN STYLE 10 Denominativa
+39 1703809 Marca de P&S RAMH SERVICIO AUTOMOTRIZ 37 Mixta
+40 1703810 Marca de P&S SCENTPASS 9 Denominativa
+41 1703811 Marca de P&S DORAL 26 Mixta
+42 1703812 Marca de P&S VISION VERDE 10 Denominativa
+43 1703813 Marca de P&S MasCorta 42 Denominativa
+44 1703814 Marca de P&S dsweb 42 Denominativa
+45 1703815 Marca de P&S Panforte 30 Denominativa
+46 1703816 Marca de P&S DORAL 22 Mixta
+47 1703817 Marca de P&S COMPACK 16 Mixta
+48 1703818 Marca de P&S DORAL 43 Mixta
+49 1703819 Marca de P&S FICUS 16 Mixta
+50 1703820 Marca de P&S Luniel 3 y 35 Denominativa
+51 1703821 Marca de P&S VERKRUISEN APICULTURA CON CONCIENCIA 45 Mixta
+52 1703822 Marca de P&S VERKRUISEN APICULTURA CON CONCIENCIA 41 Mixta
+53 1703823 Marca de P&S Fundación Ama Crecer 44 Mixta
+54 1703824 Marca de P&S DORAL 41 Mixta
+55 1703825 Marca de P&S VERKRUISEN APICULTURA CON CONCIENCIA 5 Denominativa
+56 1703826 Marca de P&S Amasandería Don Jaime Pan de Verdad 30 Mixta
+57 1703827 Marca de P&S KEYZEPA 5 Denominativa
+58 1703828 Marca de P&S Constructora Servisan Limitada 37 Mixta
+59 1703829 Marca de P&S ARCONTE 45 Denominativa
+60 1703830 Marca de P&S zumel 25 Denominativa
+61 1703831 Marca de P&S Yerka 12 Denominativa
+62 1703832 Marca de P&S Experiencia Rapanui 41 Denominativa
+63 1703833 Marca de P&S Onur 43 Denominativa
+64 1703834 Marca de P&S ABIELLE 25 Mixta
+65 1703835 Marca de P&S MARIN 014 43 Denominativa
+66 1703836 Marca de P&S Liwën 29 Denominativa
+67 1703837 Marca de P&S ARKA 11 Mixta
+68 1703838 Marca de P&S ARKA 7 Mixta
+69 1703839 Marca de P&S MYFLIPPO 42 Denominativa
+70 1703840 Marca de P&S AQUILES CAMPOS 35 y 41 Mixta
+71 1703841 Marca de P&S NGEN SbN 11, 35, 37 y 40 Mixta
+72 1703842 Marca de P&S T TAKTOR 42 Mixta
+73 1703843 Marca de P&S e4U+ ENTERTAINMENT FOR YOU 35 y 41 Mixta
 3
-67 1703615 Marca de P&S SKATING EVOLUTION 41 Mixta
-68 1703616 Marca de P&S ESLO 10 Denominativa
-69 1703617 Marca de P&S Rocket 9, 35, 39 y 42 Mixta
-70 1703618 Marca de P&S KALI KALI 10 Denominativa
-71 1703619 Marca de P&S Cafetin de Virgilio 43 Denominativa
-72 1703620 Marca de P&S CUMBRE LF 41 Denominativa
-73 1703621 Marca de P&S PROSSI 42 Denominativa
-74 1703622 Marca de P&S Waffel Haus 43 Mixta
-75 1703623 Marca de P&S
-Colegio Compañía de María Apoquindo Orden de la 
-Compañía de María N.S. 41 Mixta
-76 1703624 Marca de P&S GBISPA 35 Denominativa
-77 1703625 Marca de P&S HEXAFORM 1 Denominativa
-78 1703626 Marca de P&S PilmAI 42 Denominativa
-79 1703627 Marca de P&S RETRAMA 41 y 42 Mixta
-80 1703628 Marca de P&S CERTIVALIDA 42 Mixta
-81 1703629 Marca de P&S Atletismo 41 Mixta
-82 1703630 Marca de P&S Segu Fitness Club 41 Mixta
-83 1703631 Marca de P&S PANDA BELLO CHINESE HAMBURGER 43 Mixta
-84 1703632 Marca de P&S PilmAI 42 Mixta
-85 1703633 Marca de P&S GetCiso 42 Mixta
-86 1703634 Marca de P&S Getpay 42 Mixta
-87 1703635 Marca de P&S KIKI 41 Mixta
-88 1703636 Marca de P&S Getfiles 42 Mixta
-89 1703637 Marca de P&S bqappital 36 Mixta
-90 1703638 Marca de P&S RODAMAX 7 Denominativa
-91 1703639 Marca de P&S JANEQUEO 33 Denominativa
-92 1703640 Marca de P&S T.P.N. TALLER DE PRODUCCIÓN NACIONAL 25 Mixta
-93 1703641 Marca de P&S Getcode 42 Mixta
-94 1703642 Marca de P&S CONSEIA 9 y 42 Denominativa
-95 1703643 Marca de P&S DORAL 7 Mixta
-96 1703644 Marca de P&S MiVozLab 9 y 41 Mixta
-97 1703645 Marca de P&S DORAL 8 Mixta
-98 1703646 Marca de P&S ULTRAUNICK 16 Denominativa
-99 1703647 Marca de P&S ELD Group 37 Mixta
-100 1703648 Marca de P&S TRUST TRACKING 45 Mixta
-101 1703649 Marca de P&S NIMMUCARTZ 5 Denominativa
-102 1703650 Marca de P&S AUTIMMCA 5 Denominativa
-103 1703651 Marca de P&S DORAL 9 Mixta
-104 1703652 Marca de P&S Easycontable 35 y 42 Mixta
-105 1703653 Marca de P&S FIMCO 3, 6 y 30 Mixta
+74 1703844 Marca de P&S RINDO19 35 Denominativa
+75 1703845 Marca de P&S Black en Verde 3, 5, 10 y 35 Mixta
+76 1703846 Marca de P&S ZONA DE AHORRO COCA-COLA 32 Mixta
+77 1703847 Marca de P&S SOCLIFAR 44 Denominativa
+78 1703848 Marca de P&S 3HIELOS.cl Botilleria & Minimarket 35 Mixta
+79 1703849 Marca de P&S TESOROS DE CHILE 38 y 41 Denominativa
+80 1703850 Marca de P&S NOGAL MOTORS 37 Mixta
+81 1703851 Marca de P&S Promptuario 9 Denominativa
+82 1703852 Marca de P&S Abastece Online 35 Mixta
+83 1703853 Marca de P&S NEXVIA 7, 11, 12, 20, 21 y 28 Mixta
+84 1703854 Marca de P&S SHENGWEI 9 Mixta
+85 1703855 Marca de P&S CASTELAN 14, 35 y 40 Mixta
+86 1703856 Marca de P&S SEGUSA   S 9 y 25 Tridimensional
+87 1703857 Marca de P&S BOOK ARTIST 35 y 41 Mixta
+88 1703858 Marca de P&S TDRKING 1, 31, 35 y 39 Mixta
+89 1703859 Marca de P&S YK YERKA 12 Mixta
+90 1703860 Marca de P&S VALLE FRIO Preserving the best 29 Denominativa
+91 1703861 Marca de P&S VITAPRUNE 32 Denominativa
+92 1703862 Marca de P&S SEÑAL VIAL 6 y 40 Mixta
+93 1703863 Marca de P&S Matchwork by Worky 9 Mixta
+94 1703864 Marca de P&S NODEX 37 Denominativa
+95 1703865 Marca de P&S BoDeco 43 Denominativa
+96 1703866 Marca de P&S LATITUD 44 ISLA AUSTRAL 39 y 43 Mixta
+97 1703867 Marca de P&S ASENTIC 42 Denominativa
+98 1703868 Marca de P&S ZOOMTRIP 39 Mixta
+99 1703869 Marca de P&S Vivanti 35 Denominativa
+100 1703870 Marca de P&S CENOBRIX 5 Denominativa
+101 1703871 Marca de P&S NABU 32 Denominativa
+102 1703872 Marca de P&S Santísimo Snack 29 Denominativa
+103 1703873 Marca de P&S GEOLEX 42 Mixta
+104 1703874 Marca de P&S Stantec 37 Mixta
+105 1703875 Marca de P&S NABÛ 32 Mixta
+106 1703876 Marca de P&S HAMMER 9 Denominativa
+107 1703877 Marca de P&S
+TIERRA GLACIAL n°. 01 GIN Pre ANTÁRTICO 
+ELABORADO EN PUNTA ARENAS PATAGONIA CHILE 
+By  ORGANIC PATAGONIA 33 Mixta
+108 1703878 Marca de P&S itálico de autor 11, 30, 35 y 43 Mixta
+109 1703879 Marca de P&S TEREA BLUE 34 Denominativa
+110 1703880 Marca de P&S RIVIERA PEARL 34 Denominativa
+111 1703881 Marca de P&S Stantec 40 Mixta
 4
-106 1703654 Marca de P&S DORAL 11 Mixta
-107 1703655 Marca de P&S MANSA HAMBURGUESA 29 Denominativa
-108 1703656 Marca de P&S MONTENEGRO ELECTRICIDAD 37 Mixta
-109 1703657 Marca de P&S QUICK LUNCH ALEMAN 43 Denominativa
-110 1703658 Marca de P&S DORAL 12 Mixta
-111 1703659 Marca de P&S BedNova 42 Denominativa
-112 1703660 Marca de P&S Bio Extratus 3 Denominativa
-113 1703661 Marca de P&S DentIApro 42 Denominativa
-114 1703662 Marca de P&S STABILOX 1 Denominativa
-115 1703663 Marca de P&S DORAL 20 Mixta
-116 1703664 Marca de P&S STALO 25 y 35 Denominativa
-117 1703665 Marca de P&S aluvedi 41 Denominativa
-118 1703666 Marca de P&S DATAGLOBAL 35 Denominativa
-119 1703667 Marca de P&S SONRISAS DEL ALMA 38 Denominativa
-120 1703668 Marca de P&S KMEDICA 44 Denominativa
-121 1703669 Marca de P&S MEREL 10 Denominativa
-122 1703670 Marca de P&S Kaux 12 Denominativa
-123 1703671 Marca de P&S DORAL 21 Mixta
-124 1703672 Marca de P&S Klara 35 y 42 Denominativa
-125 1703673 Marca de P&S SONRISAS DEL ALMA 41 Denominativa
-126 1703674 Marca de P&S BUYSIDE 35 Denominativa
-127 1703675 Marca de P&S SONRISA SPR 44 Mixta
-128 1703676 Marca de P&S K'aux 12 Denominativa
-129 1703677 Marca de P&S AMIREL 18 y 35 Denominativa
-130 1703678 Marca de P&S prity design 3 y 35 Denominativa
-131 1703679 Marca de P&S DORAL 25 Mixta
-132 1703680 Marca de P&S LUXDE INGENIERIA 35 Mixta
-133 1703681 Marca de P&S Room 45 41 Denominativa
-134 1703682 Marca de P&S HF HEIFEN 9 y 11 Mixta
-135 1703683 Marca de P&S Paz Alma Terapias 44 Denominativa
-136 1703684 Marca de P&S FILL THE FRIDGE 28 Denominativa
-137 1703685 Marca de P&S 9 Figurativa
-138 1703686 Marca de P&S PRITTY D 3 y 35 Denominativa
-139 1703687 Marca de P&S D-ONE 9 Denominativa
-140 1703688 Marca de P&S Larsen Group 35 Denominativa
-141 1703689 Marca de P&S SIMTECO-J 9 y 11 Mixta
-142 1703690 Marca de P&S KLADI 6 y 19 Denominativa
-143 1703691 Marca de P&S CAROTE 21 Denominativa
-144 1703692 Marca de P&S HAMMER 9 Denominativa
-145 1703693 Marca de P&S HR HAMMER 9 Denominativa
+112 1703882 Marca de P&S TWILIGHT PEARL 34 Denominativa
+113 1703883 Marca de P&S TEREA SILVER BRIGHT 34 Denominativa
+114 1703884 Marca de P&S Wapper 11 y 21 Mixta
+115 1703885 Marca de P&S Hola Market 36 Denominativa
+116 1703886 Marca de P&S Ultra Kelp 1 Denominativa
+117 1703887 Marca de P&S Stantec 42 Mixta
+118 1703888 Marca de P&S KX ICE 33 Denominativa
+119 1703889 Marca de P&S BUNGE Soya 29 Mixta
+120 1703890 Marca de P&S OROVALLE 31 Denominativa
+121 1703891 Marca de P&S NYTHERA 9 y 41 Denominativa
+122 1703892 Marca de P&S SUMMIT 9 Mixta
+123 1703893 Marca de P&S NovaKitchens 36 y 43 Denominativa
+124 1703894 Marca de P&S Mi Voz Calcula 9 y 41 Denominativa
+125 1703895 Marca de P&S WADITUNILLA 7, 30, 35 y 39 Mixta
+126 1703896 Marca de P&S Stantec 44 Mixta
+127 1703897 Marca de P&S HIELO GREY 30 Mixta
+128 1703898 Marca de P&S SURA 42 Mixta
+129 1703899 Marca de P&S SURA 42 Mixta
+130 1703900 Marca de P&S ONE POWER 9 Denominativa
+131 1703901 Marca de P&S Novak Legal 42 y 45 Denominativa
+132 1703902 Marca de P&S Skill Center 35, 41 y 42 Mixta
+133 1703903 Marca de P&S ALESAN Soluciones Sanitarias Móviles 37 y 44 Mixta
+134 1703904 Marca de P&S TalentExperience 35 Denominativa
+135 1703905 Marca de P&S
+LUMERAX , Limpieza que ilumina tu hogar, las primeras 
+seis letras en petroleo azul y la X en narajo, figura 
+superior en petroleo y naranjo con figuras de estrellas en 
+los costados izquiedo inferior en naranjo y derecho 
+superior en naranjo 3 Mixta
+136 1703906 Marca de P&S ¡EN SAN DAMASO PRT aprobamos tu seguridad! 37 Denominativa
+137 1703907 Marca de P&S
+BIOTECNOLÓGICA PROBIOTEC BIOTECNOLOGÍA AL 
+SERVICIO DE LA VIDA 1 y 5 Mixta
+138 1703908 Marca de P&S LA CARBONERIA 35 Mixta
+139 1703909 Marca de P&S Galería Aura 43 Denominativa
+140 1703910 Marca de P&S ADOCARI 36 Denominativa
+141 1703911 Marca de P&S PLASTIORA , prácticas, resistentes, siempre contigo. al comienzo de marca letra P mas grande que la marca en color verde , la marca PLASTIORA en verde oscuro, con imagen de dos hojas sobre la letra O en verde, y palabras Práctica, resistentes , siempre contigo en verde en parte inferior bajo la marca16 Mixta
+142 1703912 Marca de P&S UPPERCAP 41 Mixta
+143 1703913 Marca de P&S KRAKEN SMI 39 Mixta
+144 1703914 Marca de P&S TalentSolution 35 Denominativa
+145 1703915 Marca de P&S Kacligal 43 Denominativa
+146 1703916 Marca de P&S OKRA DEVS 42 Mixta
 5
-146 1703694 Marca de P&S HAMMER 20 Denominativa
-147 1703695 Marca de P&S Can Can 31 y 35 Denominativa
-148 1703696 Marca de P&S NOTIA 42 Denominativa
-149 1703697 Marca de P&S 5 NORTE 35 Denominativa
-150 1703698 Marca de P&S CYCLIST CULTURE 25 Denominativa
-151 1703699 Marca de P&S VICEMI 11 Denominativa
-152 1703700 Marca de P&S OPTIMA LATAM 42 Denominativa
-153 1703701 Marca de P&S Sunwipes 3 Mixta
-154 1703702 Marca de P&S MOON CLINIC 44 Denominativa
-155 1703703 Marca de P&S DORAL 32 Mixta
-156 1703704 Marca de P&S CASA DE CRISTAL 9 Denominativa
-157 1703705 Marca de P&S Locos por el baile, todos a la pista 41 Denominativa
-158 1703706 Marca de P&S Locos por bailar, todos a la pista 41 Denominativa
-159 1703707 Marca de P&S CASA DE CRISTAL 16 Denominativa
-160 1703708 Marca de P&S CASA DE CRISTAL 38 Denominativa
-161 1703709 Marca de P&S CASA DE CRISTAL 41 Denominativa
-162 1703710 Marca de P&S GTT 41 y 42 Mixta
-163 1703711 Marca de P&S WEZET 35 Mixta
-164 1703712 Marca de P&S After Senior 44 Denominativa
-165 1703713 Marca de P&S GUSTOPLUS 9 y 42 Denominativa
-166 1703714 Marca de P&S
-enaumchile/enaum/encuentroaustralurologiaminima
-menteinvasiva 41 Denominativa
-167 1703715 Marca de P&S 36 Figurativa
-168 1703716 Marca de P&S NUBILUS 9 y 41 Denominativa
-169 1703717 Marca de P&S HÚSARES 35 Mixta
-170 1703718 Marca de P&S DORAL 18 Mixta
-171 1703719 Marca de P&S JACK WESTERN FUTURE 41 Mixta
-172 1703720 Marca de P&S LA ESTANCIA DEL MOLLE 43 Mixta
-173 1703721 Marca de P&S PLÁSTICOS SKAI 16, 17, 35 y 42 Denominativa
-174 1703722 Marca de P&S GBS REACTIVOS 1 Denominativa
-175 1703723 Marca de P&S Giraffe bio. 42 Mixta
+147 1703917 Marca de P&S FIBRA FORESTAL 41 Mixta
+148 1703918 Marca de P&S T.G TODOGATO EL MUNDO FELINO 35 Mixta
+149 1703919 Marca de P&S Antonella Alquimia Yoga Movimiento 41 Mixta
+150 1703920 Marca de P&S MORIAH 37 y 43 Mixta
+151 1703921 Marca de P&S AGENCIA DENVER STYLE RELACIONES PÚBLICAS 35 Mixta
+152 1703922 Marca de P&S TRANSPORTE SAFETY 39 Denominativa
+153 1703923 Marca de P&S Maximus Alianza Spa 37 Denominativa
+154 1703924 Marca de P&S CHILE LEYENDAS DORADA 41 Mixta
+155 1703925 Marca de P&S Cerveceria Sensaciones 32 y 35 Mixta
+156 1703926 Marca de P&S NIDOMATEA 9, 10, 11, 24 y 35 Denominativa
+157 1703927 Marca de P&S JPS ELECTRONICA 37 Mixta
+158 1703928 Marca de P&S Mtbline 35 Mixta
+159 1703929 Marca de P&S Energo 42 Mixta
+160 1703930 Marca de P&S SOYCONECTA 9 y 42 Mixta
+161 1703931 Marca de P&S CHAYMÓVIL 28 y 41 Denominativa
+162 1703932 Marca de P&S LITTLE STEPS PRE - SCHOOL 41 y 43 Mixta
+163 1703933 Marca de P&S Nuvi 9 y 42 Mixta
+164 1703934 Marca de P&S E trek 39 y 41 Mixta
+165 1703935 Marca de P&S COFFEE ART 43 Mixta
+166 1703936 Marca de P&S Amelis Shoes 25 Denominativa
+167 1703937 Marca de P&S El Peruanito 25 y 35 Denominativa
+168 1703938 Marca de P&S GÜABI 5 Mixta
+169 1703939 Marca de P&S Vikingo Tech 35 Mixta
+170 1703940 Marca de P&S NOLIA 44 Mixta
+171 1703941 Marca de P&S MONAKU 41 Denominativa
+172 1703942 Marca de P&S DYT with Style 18 y 35 Mixta
+173 1703943 Marca de P&S FLUA Health Studio by Paulina Espinoza 44 Mixta
+174 1703944 Marca de P&S GRUPO TITAN 45 Mixta
+175 1703945 Marca de P&S Previcar 9 y 42 Mixta
+176 1703946 Marca de P&S Cunko 25 Denominativa
+177 1703947 Marca de P&S CV Casa Vera Desde 1994 Supermercados 35 Mixta
+178 1703948 Marca de P&S Tostaduria la Semilla 35 Mixta
+179 1703949 Marca de P&S kinia chile 44 Denominativa
