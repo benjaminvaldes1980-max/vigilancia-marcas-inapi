@@ -508,3 +508,6 @@ RuntimeError: No encontré los enlaces de los Estados Diarios en la página de I
 2026-12-13 01:32:02  Leyendo la página de Estados Diarios de INAPI...
 2026-12-13 01:32:04  39 documentos disponibles, 0 por revisar. Marcas vigiladas: EOL, EOL Research, APM, Amor por la Marca, Calagend, APM Pro
 2026-12-13 01:32:04  Sin coincidencias nuevas.
+2026-12-14 00:48:31  Leyendo la página de Estados Diarios de INAPI...
+2026-12-14 00:48:33  37 documentos disponibles, 0 por revisar. Marcas vigiladas: EOL, EOL Research, APM, Amor por la Marca, Calagend, APM Pro
+2026-12-14 00:48:33  Sin coincidencias nuevas.
