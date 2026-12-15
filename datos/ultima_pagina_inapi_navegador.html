@@ -1,7 +1,7 @@
 <!DOCTYPE html><html class=" js flexbox flexboxlegacy canvas canvastext webgl no-touch geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths" style="--zsiqf-custom-bg-color: #0f69c4; --zsiqf-custom-bg: #0f69c4; --zsiqf-cw-bg-color: #0f69c4; --zsiqf-dynamic-text-color: var(--zsiqf-primary-color); --zsiqf-dynamic-border-color: #0f69c4;"><head>
     <!-- Global site tag (gtag.js) - Google Analytics -->
     <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async="" src="https://scripts.clarity.ms/0.8.75/clarity.js"></script><script async="" src="https://www.clarity.ms/tag/tpkfa808e9"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-4J8EQMFJ8E&amp;cx=c&amp;gtm=4e6b30"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-WP4RTG8"></script><script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-55154893-5"></script>
+    <script async="" src="https://scripts.clarity.ms/0.8.82-beta/clarity.js"></script><script async="" src="https://www.clarity.ms/tag/tpkfa808e9"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-4J8EQMFJ8E&amp;cx=c&amp;gtm=4e6cb1"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-WP4RTG8"></script><script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-55154893-5"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
@@ -43,7 +43,7 @@
 
     <script src="/bundles/modernizr?v=inCVuEFe6J4Q07A0AcRsbJic_UE5MwpRMNGcOtk94TE1"></script>
 
-<script src="https://static.zohocdn.com/zoho-salesiq-widgets/embed/fl/js/float~plain~modern.UoMNvSvFuxs_Hvi1AUw-cZ_Xp9l2WcAxJebdO9wWsUFPI0jBJ3IDENiN5d4eGRHb.js" type="module" id="zsiqscript"></script><script src="https://static.zohocdn.com/zoho-salesiq-widgets/embed/fl/js/float~plain.RfN-AhMfodJJChkvBVB_isvfeLzCjMzJRxCj6AcIOZDLpgbilhMLWJxpV3CfEK4o.js" type="nomodule" id="zsiqscript"></script><link rel="stylesheet" type="text/css" href="https://static.zohocdn.com/zoho-salesiq-widgets/embed/fl/css/float.tkG6n0YAhmvzOMcfvCTniE9kRqMLEEz7ww3jg4Y9lvnp_K9BOorile5tfnmLFNNL.css"><link rel="preconnect" href="https://static.zohocdn.com"><link rel="preconnect" href="https://static.zohocdn.com"><link rel="preconnect" href="https://us4-files.zohopublic.com"><link rel="preconnect" href="https://salesiq.zohopublic.com"><link rel="preconnect" href="https://salesiq.zoho.com"><link rel="preconnect" href="https://salesiq.zohopublic.com"><link rel="preconnect" href="https://static.zohocdn.com"></head>
+<script src="https://static.zohocdn.com/zoho-salesiq-widgets/embed/fl/js/float~plain~modern.urVkEufOa6WH7nHS3IBDiAAPEFRsVPAO3Z-RIR3gllXZlE64vdqn3Ali-l0kqEDW.js" type="module" id="zsiqscript"></script><script src="https://static.zohocdn.com/zoho-salesiq-widgets/embed/fl/js/float~plain.K4kzFsIPuuYhsXlTPBzQRxtYlHM6267wyVuRubk1NGiEs1OKSbzhJl-61xxg7bmd.js" type="nomodule" id="zsiqscript"></script><link rel="stylesheet" type="text/css" href="https://static.zohocdn.com/zoho-salesiq-widgets/embed/fl/css/float.MbLnkcUbrgAWXZjR7qLQpijShKjWcvGagKW-7tlunU3HjJXYqMb8KTFYWKIl-scQ.css"><link rel="preconnect" href="https://static.zohocdn.com"><link rel="preconnect" href="https://static.zohocdn.com"><link rel="preconnect" href="https://us4-files.zohopublic.com"><link rel="preconnect" href="https://salesiq.zohopublic.com"><link rel="preconnect" href="https://salesiq.zoho.com"><link rel="preconnect" href="https://salesiq.zohopublic.com"><link rel="preconnect" href="https://static.zohocdn.com"></head>
 <body>
     <!-- Google Tag Manager (noscript) -->
     <noscript>
@@ -68,6 +68,141 @@
     <!-- Navbar -->
 
 
+
+<style>
+    /* Cápsula de Usuario */
+    .user-capsule-badge {
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        border-radius: 50px;
+        padding: 3px 5px 3px 4px;
+    }
+
+    .capsule-avatar {
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        background-color: #0F69C4;
+        color: #ffffff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.8rem;
+        flex-shrink: 0;
+        margin-right: 8px;
+    }
+
+    .capsule-info {
+        line-height: 1.1;
+        margin-right: 8px;
+    }
+
+    .capsule-name {
+        color: #ffffff;
+        font-size: 0.8rem;
+        font-weight: 700;
+        max-width: 170px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        margin-bottom: 2px;
+    }
+
+    /* Badges de Roles */
+    .capsule-role {
+        font-size: 0.65rem;
+        font-weight: 700;
+        border-radius: 10px;
+        padding: 1px 8px;
+        text-align: center;
+        letter-spacing: 0.3px;
+    }
+
+    .badge-role-externo {
+        background-color: #17a2b8;
+        color: #ffffff;
+    }
+
+    .badge-role-inapi {
+        background-color: #ffc107;
+        color: #212529;
+    }
+
+    .badge-role-estudio {
+        background-color: #343a40;
+        color: #ffffff;
+    }
+
+    /* Botón de engranaje dentro de la cápsula */
+    .capsule-gear-btn {
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.12);
+        color: #cbd5e1 !important;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.85rem;
+        text-decoration: none !important;
+        transition: all 0.2s ease;
+    }
+
+    .capsule-gear-btn:hover {
+        background: rgba(255, 255, 255, 0.25);
+        color: #ffffff !important;
+    }
+
+    /* Botones circulares independientes (Home y Logout) */
+    .circle-action-btn {
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.1);
+        color: #cbd5e1 !important;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.85rem;
+        text-decoration: none !important;
+        border: none; /* Elimina borde nativo del botón */
+        padding: 0; /* Elimina padding interno */
+        cursor: pointer;
+        transition: all 0.2s ease;
+    }
+
+    .circle-action-btn:hover {
+        background: rgba(255, 255, 255, 0.22);
+        color: #ffffff !important;
+    }
+
+    .circle-action-logout:hover {
+        background: rgba(220, 53, 69, 0.85);
+        color: #ffffff !important;
+    }
+</style>
+<script>
+    function forceLogout() {
+        var $form = $('#logoutFormDesktop');
+
+        // Deshabilitar temporalmente interacciones visuales si lo deseas
+        $('.circle-action-logout').html('<i class="fa fa-spinner fa-spin"></i>');
+
+        $.ajax({
+            type: "POST",
+            url: $form.attr('action'),
+            data: $form.serialize(), // Esto envía el token de seguridad automáticamente
+            success: function () {
+                // El servidor ya destruyó la sesión. Ahora sí, forzamos la recarga mandándolo al inicio.
+                window.location.href = '/';
+            },
+            error: function () {
+                // Si la sesión ya estaba vencida u ocurre un error, recargamos la página actual de todos modos.
+                window.location.reload();
+            }
+        });
+    }
+</script>
 
 <div class="sticky-top">
     <!-- Navbar principal -->
@@ -110,129 +245,160 @@
 
 <!--Encabezados excluyendo los que no tienen items-->
     <a class="dropdown-item mt-4 font-weight-bold text-secondary disabled" href="#">
-        MI INAPI
+        Mi INAPI
     </a>
     <div class="dropdown-divider"></div>
     <!-- Items dentro del grupo -->
-        <a class="dropdown-item" href="/Notificaciones">
-            Notificaciones Electrónicas Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Trademark/TrademarkSavedApplications">
-            Solicitudes Guardadas de Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Trademark/TrademarkAnnotation">
-            Anotaciones Guardadas Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Trademark/TrademarkSavedUserDocuments">
-            Escritos Guardados de Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Notificaciones">
+                <span class="d-block">Notificaciones electrónicas marcas <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Trademark/TrademarkSavedApplications">
+                <span class="d-block">Solicitudes guardadas de marcas <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Trademark/TrademarkAnnotation">
+                <span class="d-block">Anotaciones guardadas marcas <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Trademark/TrademarkSavedUserDocuments">
+                <span class="d-block">Escritos guardados de marcas <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
     <a class="dropdown-item mt-4 font-weight-bold text-secondary disabled" href="#">
-        TRAMITACIÓN
+        Tramitación
     </a>
     <div class="dropdown-divider"></div>
     <!-- Items dentro del grupo -->
-        <a class="dropdown-item" href="/Trademark/TrademarkApplication/IndexTrademark">
-            Solicitar Marca
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Home/RedirectToMadridWebsite">
-            Solicitar Marca Sistema de Madrid
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Trademark/TrademarkRenewalApplication">
-            Solicitar Renovaciones
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Trademark/TrademarkAnnotation/FindAnnotation">
-            Solicitar Anotación de Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Trademark/TrademarkUserDocument">
-            Presentar Escritos de Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Trademark/TrademarkOpposition">
-            Presentar Demanda de Oposición
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/PowerOfAttorney">
-            Custodia de Poderes y Personerías
-            <span class="badge badge-warning ml-2"></span>
-        </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Trademark/TrademarkApplication/IndexTrademark">
+                <span class="d-block">Solicitar marca <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Home/RedirectToMadridWebsite">
+                <span class="d-block">Solicitar marca sistema de madrid <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Trademark/TrademarkRenewalApplication">
+                <span class="d-block">Solicitar renovaciones <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Trademark/TrademarkIGDO">
+                <span class="d-block">Solicitar IG/DO <span class="badge badge-warning ml-1">nuevo</span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Trademark/TrademarkAnnotation/FindAnnotation">
+                <span class="d-block">Solicitar anotación de marcas <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Trademark/TrademarkUserDocument">
+                <span class="d-block">Presentar escritos de marcas <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Trademark/TrademarkOpposition">
+                <span class="d-block">Presentar demanda de oposición <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/PowerOfAttorney">
+                <span class="d-block">Custodia de poderes y personerías <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
     <a class="dropdown-item mt-4 font-weight-bold text-secondary disabled" href="#">
-        PAGOS
+        Pagos
     </a>
     <div class="dropdown-divider"></div>
     <!-- Items dentro del grupo -->
-        <a class="dropdown-item" href="/Trademark/TrademarkSecondPayment">
-            Pagar Tasa de Concesión Final Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="https://pagos.diarioficial.cl/Servicios/Marca/" target="'_blank'">
-            Pagar Publicación en Diario Oficial
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Trademark/TrademarkPaymentCoupon">
-            Otros Pagos en Línea Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/TgrPaymentCoupon/TrademarkTgrCoupon">
-            Comprobantes para Pago Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Trademark/TrademarkSecondPayment">
+                <span class="d-block">Pagar tasa de concesión final marcas <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="https://pagos.diarioficial.cl/Servicios/Marca/" target="'_blank'">
+                <span class="d-block">Pagar publicación en diario oficial <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Trademark/TrademarkPaymentCoupon">
+                <span class="d-block">Otros pagos en línea marcas <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/TgrPaymentCoupon/TrademarkTgrCoupon">
+                <span class="d-block">Comprobantes para pago marcas <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
     <a class="dropdown-item mt-4 font-weight-bold text-secondary disabled" href="#">
-        SERVICIOS
+        Servicios
     </a>
     <div class="dropdown-divider"></div>
     <!-- Items dentro del grupo -->
-        <a class="dropdown-item" href="/EstadosDiariosMarcas">
-            Estados Diarios de Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/GacetaMarcas">
-            Gaceta de Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="https://buscadormarcas.inapi.cl/Marca/BuscarMarca.aspx" target="'_blank'">
-            Buscador Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Trademark/TrademarkFile">
-            Expedientes Digitales Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="https://www.registrodeempresasysociedades.cl/MarcaDominio.aspx" target="'_blank'">
-            Consulta de Marca, Registro y Dominio
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/OpenData/TrademarkOpenData" target="'_blank'">
-            Datos Abiertos Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Trademark/TrademarkRegistrationBook">
-            Libro de Registro de Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Trademark/TrademarkCertificate">
-            Certificados de Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Trademark/TrademarkNizaClassifier">
-            Clasificador Productos y Servicios
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/TitleAndCertificateValidator/TrademarkValidator" target="'_blank'">
-            Verificar Certificados Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Trademark/TrademarkFormsForPrinting">
-            Descargar Formularios (PDF)
-            <span class="badge badge-warning ml-2"></span>
-        </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/EstadosDiariosMarcas">
+                <span class="d-block">Estados diarios de marcas <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/GacetaMarcas">
+                <span class="d-block">Gaceta de marcas <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="https://buscadormarcas.inapi.cl/Marca/BuscarMarca.aspx" target="'_blank'">
+                <span class="d-block">Buscador marcas <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Trademark/TrademarkFile">
+                <span class="d-block">Expedientes digitales marcas <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="https://www.registrodeempresasysociedades.cl/MarcaDominio.aspx" target="'_blank'">
+                <span class="d-block">Consulta de marca, registro y dominio <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/OpenData/TrademarkOpenData" target="'_blank'">
+                <span class="d-block">Datos abiertos marcas <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Trademark/TrademarkRegistrationBook">
+                <span class="d-block">Libro de registro de marcas <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Trademark/TrademarkCertificate">
+                <span class="d-block">Certificados de marcas <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Trademark/TrademarkNizaClassifier">
+                <span class="d-block">Clasificador productos y servicios <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/TitleAndCertificateValidator/TrademarkValidator" target="'_blank'">
+                <span class="d-block">Verificar certificados marcas <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Trademark/TrademarkFormsForPrinting">
+                <span class="d-block">Descargar formularios (PDF) <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
 
 
                     </div>
@@ -251,121 +417,145 @@
 
 <!--Encabezados excluyendo los que no tienen items-->
     <a class="dropdown-item mt-4 font-weight-bold text-secondary disabled" href="#">
-        MI INAPI
+        Mi INAPI
     </a>
     <div class="dropdown-divider"></div>
     <!-- Items dentro del grupo -->
-        <a class="dropdown-item" href="/NotificacionesPatentes">
-            Notificaciones Electrónicas Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Patent/PatentSavedApplications">
-            Solicitudes Guardadas de Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Patent/PatentAnnotation">
-            Anotaciones Guardadas Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Patent/PatentSavedUserDocuments">
-            Escritos Guardados de Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/NotificacionesPatentes">
+                <span class="d-block">Notificaciones electrónicas patentes <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Patent/PatentSavedApplications">
+                <span class="d-block">Solicitudes guardadas de patentes <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Patent/PatentAnnotation">
+                <span class="d-block">Anotaciones guardadas patentes <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Patent/PatentSavedUserDocuments">
+                <span class="d-block">Escritos guardados de patentes <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
     <a class="dropdown-item mt-4 font-weight-bold text-secondary disabled" href="#">
-        TRAMITACIÓN
+        Tramitación
     </a>
     <div class="dropdown-divider"></div>
     <!-- Items dentro del grupo -->
-        <a class="dropdown-item" href="/Patent/PatentApplication/IndexUtilityModelOrPatent">
-            Solicitar Patente o Modelo de Utilidad
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Patent/PatentApplication/IndexDesignOrIndustrialDrawing">
-            Solicitar Diseño o Dibujo Industrial
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Patent/PatentAnnotation/FindAnnotation">
-            Solicitar Anotación de Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Patent/PatentUserDocument">
-            Presentar Escritos de Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/PowerOfAttorney">
-            Custodia de Poderes y Personerías
-            <span class="badge badge-warning ml-2"></span>
-        </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Patent/PatentApplication/IndexUtilityModelOrPatent">
+                <span class="d-block">Solicitar patente o modelo de utilidad <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Patent/PatentApplication/IndexDesignOrIndustrialDrawing">
+                <span class="d-block">Solicitar diseño o dibujo industrial <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Patent/PatentAnnotation/FindAnnotation">
+                <span class="d-block">Solicitar anotación de patentes <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Patent/PatentUserDocument">
+                <span class="d-block">Presentar escritos de patentes <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/PowerOfAttorney">
+                <span class="d-block">Custodia de poderes y personerías <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
     <a class="dropdown-item mt-4 font-weight-bold text-secondary disabled" href="#">
-        PAGOS
+        Pagos
     </a>
     <div class="dropdown-divider"></div>
     <!-- Items dentro del grupo -->
-        <a class="dropdown-item" href="/Patent/PatentFeePayment">
-            Pagar Tasa de Presentación Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Patent/PatentPaymentExternalExaminer">
-            Pagar Arancel Pericial
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Patent/PatentPaymentFinalRights">
-            Pagar Derechos Finales
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Patent/PatentPaymentPCT" target="'_blank'">
-            Pagar Tasas PCT Fase Internacional
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="https://pagos.diarioficial.cl/Servicios/Patente/" target="'_blank'">
-            Pagar Publicación en el Diario Oficial
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Patent/PatentPaymentCoupon">
-            Otros Pagos en Línea Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/TgrPaymentCoupon/PatentTgrCoupon">
-            Comprobantes para Pago Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Patent/PatentFeePayment">
+                <span class="d-block">Pagar tasa de presentación patentes <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Patent/PatentPaymentExternalExaminer">
+                <span class="d-block">Pagar arancel pericial <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Patent/PatentPaymentFinalRights">
+                <span class="d-block">Pagar derechos finales <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Patent/PatentPaymentPCT" target="'_blank'">
+                <span class="d-block">Pagar tasas PCT fase internacional <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="https://pagos.diarioficial.cl/Servicios/Patente/" target="'_blank'">
+                <span class="d-block">Pagar publicación en el diario oficial <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Patent/PatentPaymentCoupon">
+                <span class="d-block">Otros pagos en línea patentes <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/TgrPaymentCoupon/PatentTgrCoupon">
+                <span class="d-block">Comprobantes para pago patentes <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
     <a class="dropdown-item mt-4 font-weight-bold text-secondary disabled" href="#">
-        SERVICIOS
+        Servicios
     </a>
     <div class="dropdown-divider"></div>
     <!-- Items dentro del grupo -->
-        <a class="dropdown-item" href="/EstadosDiariosPatentes">
-            Estados Diarios Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Home/RedirectToPatentFinderWebsite">
-            Buscador Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Patent/PatentRegistrationBook">
-            Libro de Registro de Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/OpenData/PatentOpenData" target="'_blank'">
-            Datos Abiertos Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Patent/PatentCertificate" target="'_blank'">
-            Títulos y Certificados Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/TitleAndCertificateValidator/PatentValidator" target="'_blank'">
-            Verificar Certificados Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Patent/PatentFormsForPrinting">
-            Descargar Formularios (PDF)
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a class="dropdown-item" href="/Patent/AuthorityFilePCT">
-            Documentación Mínima PCT
-            <span class="badge badge-warning ml-2"></span>
-        </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/EstadosDiariosPatentes">
+                <span class="d-block">Estados diarios patentes <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Home/RedirectToPatentFinderWebsite">
+                <span class="d-block">Buscador patentes <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Patent/PatentRegistrationBook">
+                <span class="d-block">Libro de registro de patentes <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/OpenData/PatentOpenData" target="'_blank'">
+                <span class="d-block">Datos abiertos patentes <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Patent/PatentCertificate" target="'_blank'">
+                <span class="d-block">Títulos y certificados patentes <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/TitleAndCertificateValidator/PatentValidator" target="'_blank'">
+                <span class="d-block">Verificar certificados patentes <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Patent/PatentFormsForPrinting">
+                <span class="d-block">Descargar formularios (PDF) <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
+           <a class="dropdown-item text-wrap py-2" style="white-space: normal;" href="/Patent/AuthorityFilePCT">
+                <span class="d-block">Documentación mínima PCT <span class="badge badge-warning ml-1"></span></span>
+                
+                
+            </a>
 
 
                     </div>
@@ -397,29 +587,22 @@
             </ul>
         </div>
 
-        <span class="navbar-text mr-3 d-none d-lg-block"> </span>
-
-        <!-- Botones de usuario a la derecha del navbar para Desktop -->
-        <ul id="botonesNavbarDerecha" class="list-inline ml-auto my-auto d-none d-lg-block">
-
-            <!--íconos según roles-->
+        <!-- Bloque de Usuario y Acciones Estilo Cápsula (Desktop) -->
+        <div id="botonesNavbarDerecha" class="d-none d-lg-flex align-items-center ml-auto my-auto">
 
 
+            <!-- Botones circulares independientes (Home y Salir/Ingresar) -->
+        <div class="capsule-actions d-flex align-items-center ml-2">
+            <a class="circle-action-btn" href="/" data-toggle="tooltip" data-placement="bottom" title="" data-original-title="Home Sitio de Trámites">
+                <i class="fa fa-home"></i>
+            </a>
 
+                <a class="circle-action-btn ml-2" href="/" data-toggle="tooltip" data-placement="bottom" title="" data-original-title="Iniciar Sesión">
+                    <i class="fa fa-sign-in"></i>
+                </a>
+        </div>
 
-
-
-            <li class="list-inline-item">
-                <a class="text-white" href="/" data-toggle="tooltip" data-placement="bottom" title="" data-original-title="Home Sitio de Trámites"><span class="fa fa-home"></span></a>
-            </li>
-                <li class="list-inline-item">
-                    <a class="text-white" href="/" data-toggle="tooltip" data-placement="bottom" title="" data-original-title="Iniciar Sesión"><span class="fa fa-sign-in"></span></a>
-                </li>
-
-
-
-
-        </ul>
+        </div>
 
         
 
@@ -438,125 +621,129 @@
 
 <!--Encabezados excluyendo los que no tienen items-->
 <li class="nav-item mr-auto">    <a style="border-bottom: 1px solid #606060; color: #ff826e !important" class="nav-link ml-2 mr-2  font-weight-bold text-secondary disabled" href="#">
-        MI INAPI
+        Mi INAPI
     </a>
     <!-- Items dentro del grupo -->
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Notificaciones">
-            Notificaciones Electrónicas Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkSavedApplications">
-            Solicitudes Guardadas de Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkAnnotation">
-            Anotaciones Guardadas Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkSavedUserDocuments">
-            Escritos Guardados de Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Notificaciones" data-toggle="" data-placement="right" data-container="body">
+                Notificaciones electrónicas marcas
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkSavedApplications" data-toggle="" data-placement="right" data-container="body">
+                Solicitudes guardadas de marcas
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkAnnotation" title="" data-toggle="tooltip" data-placement="right" data-container="body" data-original-title="Solicitudes de registro de cambios en una marca que usted dejó guardadas.">
+                Anotaciones guardadas marcas
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkSavedUserDocuments" title="" data-toggle="tooltip" data-placement="right" data-container="body" data-original-title="Documentos que usted preparó para enviar a su expediente y dejó guardados.">
+                Escritos guardados de marcas
+                <span class="badge badge-warning ml-2"></span>
+            </a>
 </li><li class="nav-item mr-auto">    <a style="border-bottom: 1px solid #606060; color: #ff826e !important" class="nav-link ml-2 mr-2  font-weight-bold text-secondary disabled" href="#">
-        TRAMITACIÓN
+        Tramitación
     </a>
     <!-- Items dentro del grupo -->
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkApplication/IndexTrademark">
-            Solicitar Marca
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Home/RedirectToMadridWebsite">
-            Solicitar Marca Sistema de Madrid
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkRenewalApplication">
-            Solicitar Renovaciones
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkAnnotation/FindAnnotation">
-            Solicitar Anotación de Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkUserDocument">
-            Presentar Escritos de Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkOpposition">
-            Presentar Demanda de Oposición
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/PowerOfAttorney">
-            Custodia de Poderes y Personerías
-            <span class="badge badge-warning ml-2"></span>
-        </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkApplication/IndexTrademark" data-toggle="" data-placement="right" data-container="body">
+                Solicitar marca
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Home/RedirectToMadridWebsite" title="" data-toggle="tooltip" data-placement="right" data-container="body" data-original-title="Pida proteger su marca en varios países con una sola solicitud, mediante el Sistema de Madrid">
+                Solicitar marca sistema de madrid
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkRenewalApplication" data-toggle="" data-placement="right" data-container="body">
+                Solicitar renovaciones
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkIGDO" title="" data-toggle="tooltip" data-placement="right" data-container="body" data-original-title="Solicitar indicación geográfica o denominación de origen - Protege el nombre de un producto ligado a un lugar de origen, como un vino o un queso">
+                Solicitar IG/DO
+                <span class="badge badge-warning ml-2">nuevo</span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkAnnotation/FindAnnotation" title="" data-toggle="tooltip" data-placement="right" data-container="body" data-original-title="Pida registrar un cambio en una marca, como una transferencia o una licencia.">
+                Solicitar anotación de marcas
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkUserDocument" title="" data-toggle="tooltip" data-placement="right" data-container="body" data-original-title="Envíe documentos a su expediente, como respuestas o antecedentes.">
+                Presentar escritos de marcas
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkOpposition" title="" data-toggle="tooltip" data-placement="right" data-container="body" data-original-title="Si cree que una marca publicada afecta sus derechos, preséntese en contra de que se registre.">
+                Presentar demanda de oposición
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/PowerOfAttorney" title="" data-toggle="tooltip" data-placement="right" data-container="body" data-original-title="Guarde en INAPI los documentos que acreditan que usted puede actuar en nombre de otra persona o empresa.">
+                Custodia de poderes y personerías
+                <span class="badge badge-warning ml-2"></span>
+            </a>
 </li><li class="nav-item mr-auto">    <a style="border-bottom: 1px solid #606060; color: #ff826e !important" class="nav-link ml-2 mr-2  font-weight-bold text-secondary disabled" href="#">
-        PAGOS
+        Pagos
     </a>
     <!-- Items dentro del grupo -->
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkSecondPayment">
-            Pagar Tasa de Concesión Final Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="https://pagos.diarioficial.cl/Servicios/Marca/" target="'_blank'">
-            Pagar Publicación en Diario Oficial
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkPaymentCoupon">
-            Otros Pagos en Línea Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/TgrPaymentCoupon/TrademarkTgrCoupon">
-            Comprobantes para Pago Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkSecondPayment" title="" data-toggle="tooltip" data-placement="right" data-container="body" data-original-title="Pago final para obtener el registro de su marca una vez aprobada la solicitud">
+                Pagar tasa de concesión final marcas
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="https://pagos.diarioficial.cl/Servicios/Marca/" data-toggle="" data-placement="right" data-container="body" target="'_blank'">
+                Pagar publicación en diario oficial
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkPaymentCoupon" data-toggle="" data-placement="right" data-container="body">
+                Otros pagos en línea marcas
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/TgrPaymentCoupon/TrademarkTgrCoupon" data-toggle="" data-placement="right" data-container="body">
+                Comprobantes para pago marcas
+                <span class="badge badge-warning ml-2"></span>
+            </a>
 </li><li class="nav-item mr-auto">    <a style="border-bottom: 1px solid #606060; color: #ff826e !important" class="nav-link ml-2 mr-2  font-weight-bold text-secondary disabled" href="#">
-        SERVICIOS
+        Servicios
     </a>
     <!-- Items dentro del grupo -->
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/EstadosDiariosMarcas">
-            Estados Diarios de Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/GacetaMarcas">
-            Gaceta de Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="https://buscadormarcas.inapi.cl/Marca/BuscarMarca.aspx" target="'_blank'">
-            Buscador Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkFile">
-            Expedientes Digitales Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="https://www.registrodeempresasysociedades.cl/MarcaDominio.aspx" target="'_blank'">
-            Consulta de Marca, Registro y Dominio
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/OpenData/TrademarkOpenData" target="'_blank'">
-            Datos Abiertos Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkRegistrationBook">
-            Libro de Registro de Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkCertificate">
-            Certificados de Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkNizaClassifier">
-            Clasificador Productos y Servicios
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/TitleAndCertificateValidator/TrademarkValidator" target="'_blank'">
-            Verificar Certificados Marcas
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkFormsForPrinting">
-            Descargar Formularios (PDF)
-            <span class="badge badge-warning ml-2"></span>
-        </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/EstadosDiariosMarcas" data-toggle="" data-placement="right" data-container="body">
+                Estados diarios de marcas
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/GacetaMarcas" data-toggle="" data-placement="right" data-container="body">
+                Gaceta de marcas
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="https://buscadormarcas.inapi.cl/Marca/BuscarMarca.aspx" data-toggle="" data-placement="right" data-container="body" target="'_blank'">
+                Buscador marcas
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkFile" data-toggle="" data-placement="right" data-container="body">
+                Expedientes digitales marcas
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="https://www.registrodeempresasysociedades.cl/MarcaDominio.aspx" data-toggle="" data-placement="right" data-container="body" target="'_blank'">
+                Consulta de marca, registro y dominio
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/OpenData/TrademarkOpenData" data-toggle="" data-placement="right" data-container="body" target="'_blank'">
+                Datos abiertos marcas
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkRegistrationBook" data-toggle="" data-placement="right" data-container="body">
+                Libro de registro de marcas
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkCertificate" data-toggle="" data-placement="right" data-container="body">
+                Certificados de marcas
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkNizaClassifier" data-toggle="" data-placement="right" data-container="body">
+                Clasificador productos y servicios
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/TitleAndCertificateValidator/TrademarkValidator" data-toggle="" data-placement="right" data-container="body" target="'_blank'">
+                Verificar certificados marcas
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Trademark/TrademarkFormsForPrinting" data-toggle="" data-placement="right" data-container="body">
+                Descargar formularios (PDF)
+                <span class="badge badge-warning ml-2"></span>
+            </a>
 </li>
 
         </ul>
@@ -575,117 +762,117 @@
 
 <!--Encabezados excluyendo los que no tienen items-->
 <li class="nav-item mr-auto">    <a style="border-bottom: 1px solid #606060; color: #4cb5e8 !important" class="nav-link ml-2 mr-2  font-weight-bold text-secondary disabled" href="#">
-        MI INAPI
+        Mi INAPI
     </a>
     <!-- Items dentro del grupo -->
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/NotificacionesPatentes">
-            Notificaciones Electrónicas Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentSavedApplications">
-            Solicitudes Guardadas de Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentAnnotation">
-            Anotaciones Guardadas Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentSavedUserDocuments">
-            Escritos Guardados de Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/NotificacionesPatentes" data-toggle="" data-placement="right" data-container="body">
+                Notificaciones electrónicas patentes
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentSavedApplications" data-toggle="" data-placement="right" data-container="body">
+                Solicitudes guardadas de patentes
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentAnnotation" title="" data-toggle="tooltip" data-placement="right" data-container="body" data-original-title="Solicitudes de registro de cambios en una patente que usted dejó guardadas.">
+                Anotaciones guardadas patentes
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentSavedUserDocuments" title="" data-toggle="tooltip" data-placement="right" data-container="body" data-original-title="Documentos que usted preparó para enviar a su expediente y dejó guardados.">
+                Escritos guardados de patentes
+                <span class="badge badge-warning ml-2"></span>
+            </a>
 </li><li class="nav-item mr-auto">    <a style="border-bottom: 1px solid #606060; color: #4cb5e8 !important" class="nav-link ml-2 mr-2  font-weight-bold text-secondary disabled" href="#">
-        TRAMITACIÓN
+        Tramitación
     </a>
     <!-- Items dentro del grupo -->
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentApplication/IndexUtilityModelOrPatent">
-            Solicitar Patente o Modelo de Utilidad
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentApplication/IndexDesignOrIndustrialDrawing">
-            Solicitar Diseño o Dibujo Industrial
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentAnnotation/FindAnnotation">
-            Solicitar Anotación de Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentUserDocument">
-            Presentar Escritos de Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/PowerOfAttorney">
-            Custodia de Poderes y Personerías
-            <span class="badge badge-warning ml-2"></span>
-        </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentApplication/IndexUtilityModelOrPatent" data-toggle="" data-placement="right" data-container="body">
+                Solicitar patente o modelo de utilidad
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentApplication/IndexDesignOrIndustrialDrawing" data-toggle="" data-placement="right" data-container="body">
+                Solicitar diseño o dibujo industrial
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentAnnotation/FindAnnotation" title="" data-toggle="tooltip" data-placement="right" data-container="body" data-original-title="Pida registrar un cambio en una patente, como una transferencia o una licencia.">
+                Solicitar anotación de patentes
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentUserDocument" title="" data-toggle="tooltip" data-placement="right" data-container="body" data-original-title="Envíe documentos a su expediente, como respuestas o antecedentes.">
+                Presentar escritos de patentes
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/PowerOfAttorney" title="" data-toggle="tooltip" data-placement="right" data-container="body" data-original-title="Guarde en INAPI los documentos que acreditan que usted puede actuar en nombre de otra persona o empresa.">
+                Custodia de poderes y personerías
+                <span class="badge badge-warning ml-2"></span>
+            </a>
 </li><li class="nav-item mr-auto">    <a style="border-bottom: 1px solid #606060; color: #4cb5e8 !important" class="nav-link ml-2 mr-2  font-weight-bold text-secondary disabled" href="#">
-        PAGOS
+        Pagos
     </a>
     <!-- Items dentro del grupo -->
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentFeePayment">
-            Pagar Tasa de Presentación Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentPaymentExternalExaminer">
-            Pagar Arancel Pericial
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentPaymentFinalRights">
-            Pagar Derechos Finales
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentPaymentPCT" target="'_blank'">
-            Pagar Tasas PCT Fase Internacional
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="https://pagos.diarioficial.cl/Servicios/Patente/" target="'_blank'">
-            Pagar Publicación en el Diario Oficial
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentPaymentCoupon">
-            Otros Pagos en Línea Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/TgrPaymentCoupon/PatentTgrCoupon">
-            Comprobantes para Pago Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentFeePayment" data-toggle="" data-placement="right" data-container="body">
+                Pagar tasa de presentación patentes
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentPaymentExternalExaminer" title="" data-toggle="tooltip" data-placement="right" data-container="body" data-original-title="Pago por el examen técnico de su solicitud, hecho por un perito.">
+                Pagar arancel pericial
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentPaymentFinalRights" title="" data-toggle="tooltip" data-placement="right" data-container="body" data-original-title="Pago final para obtener su patente una vez aprobada la solicitud.">
+                Pagar derechos finales
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentPaymentPCT" title="" data-toggle="tooltip" data-placement="right" data-container="body" target="'_blank'" data-original-title="Pago de las tasas de una solicitud internacional hecha con el PCT (Tratado de Cooperación en materia de Patentes).">
+                Pagar tasas PCT fase internacional
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="https://pagos.diarioficial.cl/Servicios/Patente/" data-toggle="" data-placement="right" data-container="body" target="'_blank'">
+                Pagar publicación en el diario oficial
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentPaymentCoupon" data-toggle="" data-placement="right" data-container="body">
+                Otros pagos en línea patentes
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/TgrPaymentCoupon/PatentTgrCoupon" data-toggle="" data-placement="right" data-container="body">
+                Comprobantes para pago patentes
+                <span class="badge badge-warning ml-2"></span>
+            </a>
 </li><li class="nav-item mr-auto">    <a style="border-bottom: 1px solid #606060; color: #4cb5e8 !important" class="nav-link ml-2 mr-2  font-weight-bold text-secondary disabled" href="#">
-        SERVICIOS
+        Servicios
     </a>
     <!-- Items dentro del grupo -->
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/EstadosDiariosPatentes">
-            Estados Diarios Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Home/RedirectToPatentFinderWebsite">
-            Buscador Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentRegistrationBook">
-            Libro de Registro de Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/OpenData/PatentOpenData" target="'_blank'">
-            Datos Abiertos Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentCertificate" target="'_blank'">
-            Títulos y Certificados Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/TitleAndCertificateValidator/PatentValidator" target="'_blank'">
-            Verificar Certificados Patentes
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentFormsForPrinting">
-            Descargar Formularios (PDF)
-            <span class="badge badge-warning ml-2"></span>
-        </a>
-        <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/AuthorityFilePCT">
-            Documentación Mínima PCT
-            <span class="badge badge-warning ml-2"></span>
-        </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/EstadosDiariosPatentes" data-toggle="" data-placement="right" data-container="body">
+                Estados diarios patentes
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Home/RedirectToPatentFinderWebsite" data-toggle="" data-placement="right" data-container="body">
+                Buscador patentes
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentRegistrationBook" data-toggle="" data-placement="right" data-container="body">
+                Libro de registro de patentes
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/OpenData/PatentOpenData" data-toggle="" data-placement="right" data-container="body" target="'_blank'">
+                Datos abiertos patentes
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentCertificate" data-toggle="" data-placement="right" data-container="body" target="'_blank'">
+                Títulos y certificados patentes
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/TitleAndCertificateValidator/PatentValidator" data-toggle="" data-placement="right" data-container="body" target="'_blank'">
+                Verificar certificados patentes
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/PatentFormsForPrinting" data-toggle="" data-placement="right" data-container="body">
+                Descargar formularios (PDF)
+                <span class="badge badge-warning ml-2"></span>
+            </a>
+            <a style="padding-top: 2px; padding-bottom: 2px;" class="nav-link ml-1 mr-1" href="/Patent/AuthorityFilePCT" title="" data-toggle="tooltip" data-placement="right" data-container="body" data-original-title="Lista de documentos que se revisan en una búsqueda internacional de patentes del PCT (Tratado de Cooperación en materia de Patentes).">
+                Documentación mínima PCT
+                <span class="badge badge-warning ml-2"></span>
+            </a>
 </li>
 
         </ul>
@@ -706,9 +893,9 @@
 
     <script src="/bundles/bootstrap?v=-TTkQLQq4k3yanofrqZSmqhkvo5s6hTIigiCll_T2RI1"></script>
 
-    <script src="/bundles/tables?v=DrI24siiUMFMb_AwMVaExDE2bX7u4MxJG9Wn3q9Htsw1"></script>
+    <script src="/bundles/tables?v=DrI24siiUMFMb_AwMVaExDE2bX7u4MxJG9Wn3q9Htsw1"></script><script type="text/javascript" id="" charset="">(function(a,e,b,f,g,c,d){a[b]=a[b]||function(){(a[b].q=a[b].q||[]).push(arguments)};c=e.createElement(f);c.async=1;c.src="https://www.clarity.ms/tag/"+g;d=e.getElementsByTagName(f)[0];d.parentNode.insertBefore(c,d)})(window,document,"clarity","script","tpkfa808e9");</script>
 
-    <script src="/bundles/AjaxComponent?v=FwW2XooEOk1ZoLZEzsklTQ-V97HOXIpUkL-fhI5P_eI1"></script><script type="text/javascript" id="" charset="">(function(a,e,b,f,g,c,d){a[b]=a[b]||function(){(a[b].q=a[b].q||[]).push(arguments)};c=e.createElement(f);c.async=1;c.src="https://www.clarity.ms/tag/"+g;d=e.getElementsByTagName(f)[0];d.parentNode.insertBefore(c,d)})(window,document,"clarity","script","tpkfa808e9");</script>
+    <script src="/bundles/AjaxComponent?v=FwW2XooEOk1ZoLZEzsklTQ-V97HOXIpUkL-fhI5P_eI1"></script>
 
     <script src="/bundles/BootStrapComponent?v=N8lStc0Ba16RXGFP54i0N8eZedXq7zKP6yByEHo_nF81"></script>
 
@@ -739,25 +926,25 @@
 
     <script src="/bundles/TableComponent?v=qUG5iiyJHPWJXrtstG4dUYJBA2U30iM_jJd58CLoWuE1"></script>
 
-<script>
+    <script>
         var ajaxHelper = new JSAjaxComponent();
         var bootstrapHelper = new JSBootStrapComponent();
         $(function () {
             var tableHelper = new JSTableComponent();
             tableHelper.ExtendDataTableFunctions("#tableOldDailyStates", true, true, true, true, true, 0, "desc");
-             $("#tableOldDailyStates_filter").find("input").datepicker({
+            $("#tableOldDailyStates_filter").find("input").datepicker({
                 format: "yyyy-mm-dd",
                 language: "es",
                 autoclose: true,
                 todayHighlight: false,
-                startDate: "2024-12-04",
-                endDate:"2026-11-04"
+                startDate: "2025-01-14",
+                endDate: "2026-12-14"
             });
             $("#tableOldDailyStates_filter").find("input").change(function () {
                 $("#tableOldDailyStates_filter").find("input").keyup();
             });
         });
-</script>
+    </script>
 
 
     <div id="MainBodyContainer" class="container body-content mt-4">
@@ -776,9 +963,7 @@
                     <div class="card-header" style="background-color:#9fa5a8">Estado diario (versión corta)</div>
                     <div class="card-body text-center">
                         <br>
-                        <a style="font-size:22px">
-                        </a>
-                                <i class="fa fa-newspaper-o" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=b94c754c-58d8-f111-895b-040973dcfef1&amp;filedate=04/11/2026 12:00:00 a. m.&amp;dailyStatesTypeId=1">2026-11-04</a>
+                                <i class="fa fa-newspaper-o" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=9J_wnJibfF6Z3zLphH6SDhv0qoMRfJe6cIwIUsf-taBpb506JLD2NJ_JtP1WwX8Ye9Sh4Ry6Uts1nscT1XrKaxSb8unOg8WF-osWo_Hh1ElUs2WyTASniwlpKDQz-D3E0">2026-12-14</a>
 
                         <br>
                         <br>
@@ -790,25 +975,19 @@
                     <div class="card-header" style="background-color:#9fa5a8">Estado diario (versión extendida)</div>
                     <div class="card-body text-center">
                         <br>
-                        <a style="font-size:22px">
-                        </a>
-                                <i class="fa fa-newspaper-o" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=29e8f237-58d8-f111-895b-040973dcfef1&amp;filedate=04/11/2026 12:00:00 a. m.&amp;dailyStatesTypeId=2">2026-11-04</a>
+                                <i class="fa fa-newspaper-o" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=2h9zZqH7ulw4kmJI6pniEKJAyrGt57MwHKnJHQVgL3hYVRYlv16H8Jrd0B6-vBPJN-_DIk0UwS8ran4gQvuyTdhXfAv8ABQkGJZjtCqFU6eDXHQQp28gCcoaJI0WJNKn0">2026-12-14</a>
 
                         <br>
                         <br>
                     </div>
                 </div>
             </div>
-
             <div class="col-md-4">
                 <div class="card mb-2">
                     <div class="card-header" style="background-color:#9fa5a8">Presentaciones</div>
                     <div class="card-body text-center">
                         <br>
-                        <a style="font-size:22px">
-                        </a>
-                                <i class="fa fa-newspaper-o" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=d8545970-4ed8-f111-895b-040973dcfef1&amp;filedate=03/11/2026 12:00:00 a. m.&amp;dailyStatesTypeId=5">2026-11-03</a>
-
+                                <i class="fa fa-newspaper-o" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=feNFl9J3-Kb4Gn_vLaFw72ebAg-Lpmwy9i-8aLvFnAWQtnjDonlhgaFaImptF95NEkx-Un0G7QEVtzsprD-d8A1frlbNGggHDwFEAoccKlqKo8KHL4gZq9l1-7NcrdDs0">2026-12-11</a>
 
                         <br>
                         <br>
@@ -829,138 +1008,117 @@
                     <tr><th data-dt-column="0" rowspan="1" colspan="1" class="dt-type-date dt-orderable-asc dt-orderable-desc dt-ordering-desc" aria-sort="descending"><div class="dt-column-header"><span class="dt-column-title">Fecha</span><span class="dt-column-order" role="button" aria-label="Fecha: Activate to remove sorting" tabindex="0"></span></div></th><th data-dt-column="1" rowspan="1" colspan="1" class="dt-orderable-asc dt-orderable-desc"><div class="dt-column-header"><span class="dt-column-title">Estado Diario (versión corta)</span><span class="dt-column-order" role="button" aria-label="Estado Diario (versión corta): Activate to sort" tabindex="0"></span></div></th><th data-dt-column="2" rowspan="1" colspan="1" class="dt-orderable-asc dt-orderable-desc"><div class="dt-column-header"><span class="dt-column-title">Estado Diario (versión extendida)</span><span class="dt-column-order" role="button" aria-label="Estado Diario (versión extendida): Activate to sort" tabindex="0"></span></div></th><th data-dt-column="3" rowspan="1" colspan="1" class="dt-orderable-asc dt-orderable-desc"><div class="dt-column-header"><span class="dt-column-title">Presentaciones</span><span class="dt-column-order" role="button" aria-label="Presentaciones: Activate to sort" tabindex="0"></span></div></th></tr>
                 </thead>
                 <tbody><tr>
-                                    <td class="dt-type-date sorting_1">
-                                        2026-11-04
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=b94c754c-58d8-f111-895b-040973dcfef1&amp;filedate=04/11/2026 12:00:00 a. m.&amp;dailyStatesTypeId=1">2026-11-04</a>
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=29e8f237-58d8-f111-895b-040973dcfef1&amp;filedate=04/11/2026 12:00:00 a. m.&amp;dailyStatesTypeId=2">2026-11-04</a>
-                                    </td>
-                                    <td>
-                                    </td>
-                                </tr><tr>
-                                    <td class="dt-type-date sorting_1">
-                                        2026-11-03
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=f8d7392e-8fd7-f111-895b-040973dcfef1&amp;filedate=03/11/2026 12:00:00 a. m.&amp;dailyStatesTypeId=1">2026-11-03</a>
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=4b42301e-8fd7-f111-895b-040973dcfef1&amp;filedate=03/11/2026 12:00:00 a. m.&amp;dailyStatesTypeId=2">2026-11-03</a>
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=d8545970-4ed8-f111-895b-040973dcfef1&amp;filedate=03/11/2026 12:00:00 a. m.&amp;dailyStatesTypeId=5">2026-11-03</a>
-                                    </td>
-                                </tr><tr>
-                                    <td class="dt-type-date sorting_1">
-                                        2026-11-02
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=76a4c21e-c6d6-f111-895b-040973dcfef1&amp;filedate=02/11/2026 12:00:00 a. m.&amp;dailyStatesTypeId=1">2026-11-02</a>
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=526c4b0a-c6d6-f111-895b-040973dcfef1&amp;filedate=02/11/2026 12:00:00 a. m.&amp;dailyStatesTypeId=2">2026-11-02</a>
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=db9600ae-83d7-f111-895b-040973dcfef1&amp;filedate=02/11/2026 12:00:00 a. m.&amp;dailyStatesTypeId=5">2026-11-02</a>
-                                    </td>
-                                </tr><tr>
-                                    <td class="dt-type-date sorting_1">
-                                        2026-10-30
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=2f22d774-6ad4-f111-895b-040973dcfef1&amp;filedate=30/10/2026 12:00:00 a. m.&amp;dailyStatesTypeId=1">2026-10-30</a>
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=f83d9c62-6ad4-f111-895b-040973dcfef1&amp;filedate=30/10/2026 12:00:00 a. m.&amp;dailyStatesTypeId=2">2026-10-30</a>
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=9ed10b6c-c3d6-f111-895b-040973dcfef1&amp;filedate=30/10/2026 12:00:00 a. m.&amp;dailyStatesTypeId=5">2026-10-30</a>
-                                    </td>
-                                </tr><tr>
-                                    <td class="dt-type-date sorting_1">
-                                        2026-10-29
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=a0618840-a1d3-f111-895b-040973dcfef1&amp;filedate=29/10/2026 12:00:00 a. m.&amp;dailyStatesTypeId=1">2026-10-29</a>
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=4cfb302f-a1d3-f111-895b-040973dcfef1&amp;filedate=29/10/2026 12:00:00 a. m.&amp;dailyStatesTypeId=2">2026-10-29</a>
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=c0609389-65d4-f111-895b-040973dcfef1&amp;filedate=29/10/2026 12:00:00 a. m.&amp;dailyStatesTypeId=5">2026-10-29</a>
-                                    </td>
-                                </tr><tr>
-                                    <td class="dt-type-date sorting_1">
-                                        2026-10-28
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=0ade0a62-d8d2-f111-895b-040973dcfef1&amp;filedate=28/10/2026 12:00:00 a. m.&amp;dailyStatesTypeId=1">2026-10-28</a>
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=5c526829-d8d2-f111-895b-040973dcfef1&amp;filedate=28/10/2026 12:00:00 a. m.&amp;dailyStatesTypeId=2">2026-10-28</a>
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=fb8e3fb0-99d3-f111-895b-040973dcfef1&amp;filedate=28/10/2026 12:00:00 a. m.&amp;dailyStatesTypeId=5">2026-10-28</a>
-                                    </td>
-                                </tr><tr>
-                                    <td class="dt-type-date sorting_1">
-                                        2026-10-27
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=59c70cf9-0ed2-f111-895b-040973dcfef1&amp;filedate=27/10/2026 12:00:00 a. m.&amp;dailyStatesTypeId=1">2026-10-27</a>
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=7aeb34e4-0ed2-f111-895b-040973dcfef1&amp;filedate=27/10/2026 12:00:00 a. m.&amp;dailyStatesTypeId=2">2026-10-27</a>
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=f76e4aa6-cfd2-f111-895b-040973dcfef1&amp;filedate=27/10/2026 12:00:00 a. m.&amp;dailyStatesTypeId=5">2026-10-27</a>
-                                    </td>
-                                </tr><tr>
-                                    <td class="dt-type-date sorting_1">
-                                        2026-10-26
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=8500dbc1-45d1-f111-895b-040973dcfef1&amp;filedate=26/10/2026 12:00:00 a. m.&amp;dailyStatesTypeId=1">2026-10-26</a>
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=00d77bb0-45d1-f111-895b-040973dcfef1&amp;filedate=26/10/2026 12:00:00 a. m.&amp;dailyStatesTypeId=2">2026-10-26</a>
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=b8f2f194-0cd2-f111-895b-040973dcfef1&amp;filedate=26/10/2026 12:00:00 a. m.&amp;dailyStatesTypeId=5">2026-10-26</a>
-                                    </td>
-                                </tr><tr>
-                                    <td class="dt-type-date sorting_1">
-                                        2026-10-23
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=72b9f563-eace-f111-895b-040973dcfef1&amp;filedate=23/10/2026 12:00:00 a. m.&amp;dailyStatesTypeId=1">2026-10-23</a>
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=17ced549-eace-f111-895b-040973dcfef1&amp;filedate=23/10/2026 12:00:00 a. m.&amp;dailyStatesTypeId=2">2026-10-23</a>
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=7214effa-40d1-f111-895b-040973dcfef1&amp;filedate=23/10/2026 12:00:00 a. m.&amp;dailyStatesTypeId=5">2026-10-23</a>
-                                    </td>
-                                </tr><tr>
-                                    <td class="dt-type-date sorting_1">
-                                        2026-10-22
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=5311d250-21ce-f111-895b-040973dcfef1&amp;filedate=22/10/2026 12:00:00 a. m.&amp;dailyStatesTypeId=1">2026-10-22</a>
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=ea0d0b38-21ce-f111-895b-040973dcfef1&amp;filedate=22/10/2026 12:00:00 a. m.&amp;dailyStatesTypeId=2">2026-10-22</a>
-                                    </td>
-                                    <td>
-                                            <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?stream_id=879cedc0-e1ce-f111-895b-040973dcfef1&amp;filedate=22/10/2026 12:00:00 a. m.&amp;dailyStatesTypeId=5">2026-10-22</a>
-                                    </td>
-                                </tr></tbody>
+                            <td class="dt-type-date sorting_1">2026-12-14</td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=Mw9FzDSU36Uxdrg3uERzflCgrZCmjKbSQqR3JQIVhRGhSC-iqq4WZnXsr4ax51zuH1FELHcGt5-lz64pOKvho_-9UkTBzTdswz1m--PktbHEW4ZqISZKzhu4xd7nqh3x0">2026-12-14</a>
+                            </td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=zoxVWh9sJhRennUFr8QYq3N0gorw5XCmOALDELSWynJq6MAfdkpLtP7Se_YnRRgoOVwmc6eEwJ6Zr1mP-lwPC_-B4V32iQlbIOIaBpMCw3ordtc6dP9mMNXOROn8LAIa0">2026-12-14</a>
+                            </td>
+                            <td>
+                            </td>
+                        </tr><tr>
+                            <td class="dt-type-date sorting_1">2026-12-11</td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=geWY1UQ7drl41SfJnk5xmkvVpYkTsHzD9FlTsPgybnsysgfqbV9mdhBysavRLt_n53mlfK0HiQE_oKEcDD627eJ6JhXRLitfK34MiZCxnD0RMYKyh-BSLTlOkL3qMvSl0">2026-12-11</a>
+                            </td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=OLr4ZtZjINMTRRfi7QROEcQ3glSrLsmGm-CP_tUhqIcRVN3MHkDlziQYpOldzJMy-uT6uKA8GJ9XO6UOGjuMr5Di5Z3K9T7EdbFF66dH--2BhNY41VSUrLGqwm2OF1Vr0">2026-12-11</a>
+                            </td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=xxy9ZlbqB29403W7TMW_R8-pgYph-PYzFCl-0t1QArui3TioP_iImdqnd9zHAMAogktlotMxY-3zneie_l8ADkKMekLLYGUhHYqh4B3L9_FvGiC7CeunV64BA42iViP70">2026-12-11</a>
+                            </td>
+                        </tr><tr>
+                            <td class="dt-type-date sorting_1">2026-12-10</td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=WsrS8Lad3T5LDhETVRSJFrKsrUIlkNtz32Se5_W7P9VcpSmyhvPyYTGOm2KWAVxTLZQiwdZYd9H520LccPfhrFGpYGGrxM9i4cosvlBKqMAoSTkAe5cuK-JH52lLykKg0">2026-12-10</a>
+                            </td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=9vBkYb5UEU9iWAUOxP3UXwitCoE6dwwCJOGRfDCIsLVlTtFww0HQBv3JDAsOwzrG2aF0gSjS4P8DB_O8Ucbhmyow35Sk27_HAT6wl8y7A-Y_EMkQWnWlIPKF98GJbBfd0">2026-12-10</a>
+                            </td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=e0XgUKrFUWMZ_ufzc5aAFByVQmc6QncX3ma7nmW7chmPgQfD107RqE_HTB5zCxUIjHtFZHiEDHCV8cVRWlPobn-okfIwVnUt_BoTaj_A3FNJtRMPWGTyhO5_EkMzxNsu0">2026-12-10</a>
+                            </td>
+                        </tr><tr>
+                            <td class="dt-type-date sorting_1">2026-12-09</td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=wDoxmil2wzZSECTzthFdl1fHxc_b-NDn9OiMYqmQojPZAJtkicFYV9AH93P1DnpXv4ee6KBIT1UfkdbN8Fesy777zZbdwv8G47yy5sUib-XTmxEfKDiB5EUcEEQJxRY50">2026-12-09</a>
+                            </td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=SAdHAv2rwRpw0YFLay3UoNiVZJekHVreBrkwoPcQ2sg29VBGSuqit8PWJrtNl_2jFNkrfjm-kOoivirKXlm8vl81Tg5tZgKbsLdTm_FyzpZQ_EJfgbQKNFuy8ApLuPaf0">2026-12-09</a>
+                            </td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=YSxqCNwXqofdTZ8fZh5K7EuajBS9a_DtuOUPWuDzaORXgPaCwAsqhJWEn0B0mWXtBKuSaYN_xoakbOEqRxHEdz9qX5YOEW7KGbcaNwCXn7bEKUO6zfqHgq-Be10Xhnvq0">2026-12-09</a>
+                            </td>
+                        </tr><tr>
+                            <td class="dt-type-date sorting_1">2026-12-07</td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=XcOn-SiEgyfc8KTXvv6g6NA9qksAzZXWS97d_zzqdkG6W8JXlZh9z2kSAxVdcIP_-cUzC9COqMWawN7fYxYG_ok4mf9ZOCSW4D2pIWJVTYfYNphGHfpKs7C3Mp3OBo4Z0">2026-12-07</a>
+                            </td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=luYB_uYD9ZZbU14wD3Gr05GxYquET6GXG20H7X2DUYF-UsP7AyGzunYPCx68wFWjs_GE8K1YhzY4Dny00y61bYXxOyhc58l3O-LjsGj3Z-k4PeeGqSYK0NcOBxQZnso50">2026-12-07</a>
+                            </td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=iL8w9gKISAt-Q4_mjkt4YUcNId9VGdf3fGgGYPNdiZ3qTNEpe5chUtyB-Thw7E8D-AoqbX_gL5c56GP-RjqVVa4K5CYfATa745IlfktSuvPOzK3waxrP9WZaUWlCtoTS0">2026-12-07</a>
+                            </td>
+                        </tr><tr>
+                            <td class="dt-type-date sorting_1">2026-12-04</td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=nwg7n4ytC4kruE4YKtG9qKFtXHCRmokcf9Bj89RSP8H6wRkyIE0WU1cdY3l3i2bK77P-6Ph7NWDjOnzA_67Y6wvWCdxDj1lkCyisw3aEQqGnxDaflroEz42uJDqX6Xw00">2026-12-04</a>
+                            </td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=yjg4TXnJb6Tu1tRFISwPpUBeJZCPPDPXM9FFWfnVjAAcJNULvPI44M1x5d5HspgANWEEa-brZCBd8NYEzIBiu5d-J_39RaQBCf82FwEiEyoRO-cjRAygeuuE-iylaIOm0">2026-12-04</a>
+                            </td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=aCkH3mZentGLLvbXygAz1B1P7sRtvnMepPXWf8nrAJqS0sSnWd1SDKkKOINuUkZum6NhhUOEUm4dPQntJBgi6P6kVnxvAx0T24lsxbHw_TE5Ol3l0pe54jqh8TDPXzVp0">2026-12-04</a>
+                            </td>
+                        </tr><tr>
+                            <td class="dt-type-date sorting_1">2026-12-03</td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=mPFc3mBp9Xm6h3v04k8ovEFHoeUAhUOuUgaFGtIlTjnm-pccwD8boctkHX-cRj2Betd_z6VYk75jL-mH5mEfuSvXdxoWy3q7gd8nncGmTGY1uC0v0EQHTZ4W5FiH9Nvy0">2026-12-03</a>
+                            </td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=QmsJ3DVk9BmvrGjnev23EqOCSnV7Lz7GaH1DqBFc4kJXQgxNR1J-Q7ZQI6PyFvoHoawXVlNcbxIvUYfJR7tZALxfPgWkc10DuWv6z5Q16n6eIiPmlrKIdzXGaL0LCg970">2026-12-03</a>
+                            </td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=4cTXVy8EAL-u0tMeVy10Fo-8R0ge_s-WqzUWmggauHt65tRQPFv8PYSz5Hvo6yyOnYsAIwFH2PPiBo8o2PamVy8WeZzuW-Jxk3bfNYi5EuMHI-ATTehd3rDmGo6vdqXv0">2026-12-03</a>
+                            </td>
+                        </tr><tr>
+                            <td class="dt-type-date sorting_1">2026-12-02</td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=yEbezEy87w5LImiBFECcuLuPl2B-CIrrzwYv_Cp8OGSUT2OFdPL9u4b-BwFWuXw8R98Xk6cwRD-e1-ldHcJfPEKrnAOvyHZfD3KcbWgcNJHwMIY_EMriVEoVoZqpKDcD0">2026-12-02</a>
+                            </td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=lv4SP52YEwZUdqAeKakNJlHhz_5Rc6O-Bj6lIPg5bwLX05O2Ku0ihZQtYSAE3jsv9ZeqDzlht3zdhKQLgzkU_MPTt7pF0pGm6OJY-VH7fEuhQTzbbkCV5xvntGOz9PEW0">2026-12-02</a>
+                            </td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=6EC-LhKpdgG47hWNnJ7YUASAhfZrdbD9-NFDCHO6rXtmIq5hsW3AYaPrUOlmvaG6n1GotyaQeF64BgwpXQ7JRYbG_lxte4S-WHUrj95T7Nf6A9sPBIOI0nwaUBhCXqHo0">2026-12-02</a>
+                            </td>
+                        </tr><tr>
+                            <td class="dt-type-date sorting_1">2026-12-01</td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=MIVzhXmkL7wRzMGXdLyUZg4Z83ptFeJ8ZQXOKYaRpHEGd4Kcz_c4-X17qdEu2v_PTXwrTcOQ1THAwEWabLRJb5cFCtXicoX2qR6k7y_QUDxGHjsvg1z519PErs9DDWyk0">2026-12-01</a>
+                            </td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=40TbH8NK-m39wtCeS2PJjLwiBuTOV42QBou1mBIXmBvImOrK8Qsr8ahuTJV6DmNDCGeyQ9tTHS9Vrg8KvO9K4Q8yrNUzGH-8xhDuB0Epl9t0z9Ho1BcYccIoH9BGaEQf0">2026-12-01</a>
+                            </td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=tEG2FUPQJmVDLMdHk9RsaTPpzYuJ6a7_IFofVpw0pplFjzAPCrdfpxAESv1NY-RZDll3SpkXmv6ycnHTz8czNPC6qwH_PgBk4geFs10MIhBFGMYln3FOkzdGlY5TIZzM0">2026-12-01</a>
+                            </td>
+                        </tr><tr>
+                            <td class="dt-type-date sorting_1">2026-11-30</td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=bfM9gcuQKKii2IFekWZjYwOcG6azgCRChnGt4DQh7imWQDP7GLCfq5xK6i70mtezSmCLSI6pSlfywvAEHgw6Qslg0DobMPZICtrSO0p2QV6sUNJ9oNFHOfzvKBlk4XyC0">2026-11-30</a>
+                            </td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=opnVtpgHuLrTunEZtp2CWgxeswCAIEoQ_U9Ke73yerBuHD892gkYOYKHbpm9k52DjwY2C1AtUyv8mwDZzWNQ3Ny-5EhYtFZa3ERT1g8ghwUNWgYwdkyLrbM0O2P_Osnq0">2026-11-30</a>
+                            </td>
+                            <td>
+        <i class="fa fa-download" aria-hidden="true"></i> <a href="/Trademark/TrademarkDailyStatus/DownloadFile?t=vUBsmlxGQa9ML8Uj6rQPaxmkRiL6HBw-l4q-lrgvVKgcbtCvDtRTFtFpN42Xln5FkUUORNKWXkJ5OOyWjV9stZJP6T385HEorwY60CPlHE9PlId8dcwEU-KuwiEitoQS0">2026-11-30</a>
+                            </td>
+                        </tr></tbody>
             <tfoot></tfoot></table><br><div class="dt-info" aria-live="polite" id="tableOldDailyStates_info" role="status">Mostrando 1 a 10 de 486 registros</div><div class="d-flex justify-content-end mt-2"><div class="dt-paging"><nav aria-label="pagination"><ul class="pagination"><li class="dt-paging-button page-item disabled"><a class="page-link first" aria-controls="tableOldDailyStates" aria-disabled="true" aria-label="First" data-dt-idx="first" tabindex="-1">«</a></li><li class="dt-paging-button page-item disabled"><a class="page-link previous" aria-controls="tableOldDailyStates" aria-disabled="true" aria-label="Previous" data-dt-idx="previous" tabindex="-1">Anterior</a></li><li class="dt-paging-button page-item active"><a href="#" class="page-link" aria-controls="tableOldDailyStates" aria-current="page" data-dt-idx="0">1</a></li><li class="dt-paging-button page-item"><a href="#" class="page-link" aria-controls="tableOldDailyStates" data-dt-idx="1">2</a></li><li class="dt-paging-button page-item"><a href="#" class="page-link" aria-controls="tableOldDailyStates" data-dt-idx="2">3</a></li><li class="dt-paging-button page-item"><a href="#" class="page-link" aria-controls="tableOldDailyStates" data-dt-idx="3">4</a></li><li class="dt-paging-button page-item"><a href="#" class="page-link" aria-controls="tableOldDailyStates" data-dt-idx="4">5</a></li><li class="dt-paging-button page-item"><a href="#" class="page-link ellipsis" aria-controls="tableOldDailyStates" data-dt-idx="ellipsis">…</a></li><li class="dt-paging-button page-item"><a href="#" class="page-link" aria-controls="tableOldDailyStates" data-dt-idx="48">49</a></li><li class="dt-paging-button page-item"><a href="#" class="page-link next" aria-controls="tableOldDailyStates" aria-label="Next" data-dt-idx="next">Siguiente</a></li><li class="dt-paging-button page-item"><a href="#" class="page-link last" aria-controls="tableOldDailyStates" aria-label="Last" data-dt-idx="last">»</a></li></ul></nav></div></div></div>
         </div>
-
     </div>
 </div>
 
@@ -1049,7 +1207,7 @@
                             </p>
 
                             <p>
-                                <i class="fa fa-map-marker" aria-hidden="true"></i> Carabineros de Chile Nº 195, Santiago, Chile
+                                <i class="fa fa-map-marker" aria-hidden="true"></i> Av. Libertador Bernardo O'Higgins 194, Santiago
                             </p>
 
                             <p><i class="fa fa-mobile" aria-hidden="true"></i> Tel. (56 2) 2 887 0400</p>
@@ -1081,7 +1239,7 @@
                                 <li class=""><a href="https://www.inapi.cl/mapa-del-sitio" target="_self">Mapa del Sitio</a></li>
                                 <li class=""><a href="https://www.inapi.cl/uso-de-los-contenidos-de-este-sitio" target="_self">Uso de los Contenidos de este Sitio</a></li>
                                 <li class=""><a href="https://www.inapi.cl/accesibilidad" target="_self">Accesibilidad</a></li>
-                                <li class=""><a href="https://www.inapi.cl/docs/default-source/default-document-library/politica_de_privacidad.pdf?sfvrsn=b781d48b_2" target="_blank">Política de privacidad</a></li>
+                                <li class=""><a href="https://www.inapi.cl/docs/default-source/default-document-library/politica_de_privacidad.pdf?sfvrsn=b781d48b_2" target="_blank" rel="noopener noreferrer" title="Política de privacidad (PDF, 53,8 KB) — cómo tratamos tus datos personales y tus derechos.">Política de privacidad</a></li>
                             </ul>
                         </div>
                     </div>
@@ -1091,22 +1249,17 @@
 
 
 
-
-
             <div class="footer-abajo d-print-none">
                 <div class="row">
                     <!-- Agregamos estilo/clase para darle un margen izquierdo de 80px -->
                     <div class="col-md-12" style="padding-left: 80px;">
                         <p class="text-white float-left mr-3">©2026 <b>INAPI</b>. Todos los derechos reservados</p>
-                        <p class="text-white float-left">v 2.3.119.0</p>
+                        <p class="text-white float-left mr-3">Actualizado: 14 de diciembre de 2026.</p>
+                        <p class="text-white float-left">v 2.3.123.0</p>
                         <img class="float-right mr-2 d-none d-md-block" src="/Content/Images/img-footer.png">
                     </div>
                 </div>
             </div>
-
-
-
-
 
         </div>
     </footer>
