@@ -1,6 +1,3 @@
-2026-12-15 07:07:48
-Vía directa sin enlaces: HTTP 200, 605747 caracteres
+2026-12-16 02:59:17
+Vía directa sin enlaces: HTTP 200, 606428 caracteres
 Navegador usado: msedge
-Petición 204 https://www.google-analytics.com/g/collect?v=2&tid=G-4J8EQMFJ8E&gtm=45je6cb1v9114126249za20oxf1&_p=1797329264418&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAI&cid=78066 (0 car.)
-Petición 200 https://salesiq.zohopublic.com/visitor/v3/channels/website?widget_code=siqe04e6026488690c5cfad17f79a62fb74abc0aa6c6f17df69a7aa9beaa6a0d4ce&page_title=Estados+Di (35309 car.)
-Petición 200 https://salesiq.zohopublic.com/visitor/v2/inapichile/livevisitors/6ac9560c-48f8-4b9c-b453-d74cbffd1d58/triggers (180 car.)
