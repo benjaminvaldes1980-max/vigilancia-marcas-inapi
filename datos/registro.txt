@@ -619,3 +619,81 @@ Traceback (most recent call last):
 RuntimeError: No hay conexión con INAPI (revisa tu internet).
 
 2026-12-16 18:11:44  Diagnóstico generado: /home/runner/work/vigilancia-marcas-inapi/vigilancia-marcas-inapi/diagnostico/Diagnostico_Vigilancia_INAPI_2026-12-16_1811.zip
+2026-12-17 15:02:57  Leyendo la página de Estados Diarios de INAPI...
+2026-12-17 15:03:57  ERROR: Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 252, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 85, in create_connection
+    raise err
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/connection.py", line 73, in create_connection
+    sock.connect(sa)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 783, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1115, in _validate_conn
+    conn.connect()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 853, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connection.py", line 261, in _new_conn
+    raise ConnectTimeoutError(
+urllib3.exceptions.ConnectTimeoutError: (<HTTPSConnection(host='tramites.inapi.cl', port=443) at 0x770d7a7f7a70>, 'Connection to tramites.inapi.cl timed out. (connect timeout=60)')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py", line 837, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/util/retry.py", line 564, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='tramites.inapi.cl', port=443): Max retries exceeded with url: /EstadosDiariosMarcas (Caused by ConnectTimeoutError(<HTTPSConnection(host='tramites.inapi.cl', port=443) at 0x770d7a7f7a70>, 'Connection to tramites.inapi.cl timed out. (connect timeout=60)'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/vigilancia-marcas-inapi/vigilancia-marcas-inapi/vigilancia_inapi.py", line 1055, in _revisar
+    docs = fuente.listar()
+           ^^^^^^^^^^^^^^^
+  File "/home/runner/work/vigilancia-marcas-inapi/vigilancia-marcas-inapi/vigilancia_inapi.py", line 683, in listar
+    r = self.sesion.get(URL_PAGINA, timeout=60)  # los errores de conexión suben (para reintentar)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 671, in get
+    return self.request("GET", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 717, in send
+    raise ConnectTimeout(e, request=request)
+requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='tramites.inapi.cl', port=443): Max retries exceeded with url: /EstadosDiariosMarcas (Caused by ConnectTimeoutError(<HTTPSConnection(host='tramites.inapi.cl', port=443) at 0x770d7a7f7a70>, 'Connection to tramites.inapi.cl timed out. (connect timeout=60)'))
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/vigilancia-marcas-inapi/vigilancia-marcas-inapi/vigilancia_inapi.py", line 1610, in main
+    revisar(manual, inicio)
+  File "/home/runner/work/vigilancia-marcas-inapi/vigilancia-marcas-inapi/vigilancia_inapi.py", line 1033, in revisar
+    _revisar(fuente, requests, manual, inicio)
+  File "/home/runner/work/vigilancia-marcas-inapi/vigilancia-marcas-inapi/vigilancia_inapi.py", line 1059, in _revisar
+    raise RuntimeError("No hay conexión con INAPI (revisa tu internet).") from e
+RuntimeError: No hay conexión con INAPI (revisa tu internet).
+
+2026-12-17 15:03:57  Diagnóstico generado: /home/runner/work/vigilancia-marcas-inapi/vigilancia-marcas-inapi/diagnostico/Diagnostico_Vigilancia_INAPI_2026-12-17_1503.zip
