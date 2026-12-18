@@ -1,1 +1,6 @@
-2026-12-17 15:03:57
+2026-12-18 14:44:53
+Vía directa sin enlaces: HTTP 200, 606847 caracteres
+Navegador usado: msedge
+Petición 204 https://www.google-analytics.com/g/collect?v=2&tid=G-4J8EQMFJ8E&gtm=45je6cg1v9114126249za20oxf1&_p=1797615889921&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAI&cid=10405 (0 car.)
+Petición 204 https://l.clarity.ms/collect (0 car.)
+Petición 204 https://l.clarity.ms/collect (0 car.)
