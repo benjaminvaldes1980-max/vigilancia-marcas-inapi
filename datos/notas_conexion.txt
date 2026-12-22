@@ -1,3 +1,5 @@
-2026-12-21 18:06:24
+2026-12-22 16:23:29
 Vía directa sin enlaces: HTTP 200, 606847 caracteres
 Navegador usado: msedge
+Petición 204 https://www.google-analytics.com/g/collect?v=2&tid=G-4J8EQMFJ8E&gtm=45je6cg1v9114126249za20oxf1&_p=1797967406129&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAI&cid=12825 (0 car.)
+Petición 204 https://r.clarity.ms/collect (0 car.)
