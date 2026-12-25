@@ -1,6 +1,6 @@
-2026-12-24 15:48:46
-Vía directa sin enlaces: HTTP 200, 606847 caracteres
+2026-12-25 15:45:17
+Vía directa sin enlaces: HTTP 200, 605747 caracteres
 Navegador usado: msedge
-Petición 204 https://www.google-analytics.com/g/collect?v=2&tid=G-4J8EQMFJ8E&gtm=45je6cg1v9114126249za20oxf1&_p=1798138122608&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAI&cid=18154 (0 car.)
-Petición 204 https://t.clarity.ms/collect (0 car.)
-Petición 204 https://t.clarity.ms/collect (0 car.)
+Petición 204 https://www.google-analytics.com/g/collect?v=2&tid=G-4J8EQMFJ8E&gtm=45je6cg1v9114126249za20oxf1&_p=1798224314554&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAI&cid=62174 (0 car.)
+Petición 204 https://n.clarity.ms/collect (0 car.)
+Petición 204 https://n.clarity.ms/collect (0 car.)
